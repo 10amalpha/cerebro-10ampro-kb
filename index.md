@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 175 posts de Substack (56 exclusivos para suscriptores), 284 episodios de YouTube, 2048 posts de X en 12 archivos mensuales, 394 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 176 posts de Substack (57 exclusivos para suscriptores), 284 episodios de YouTube, 2059 posts de X en 12 archivos mensuales, 394 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -304,11 +304,11 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-02-27 · E141: AMD y el negocio de las inferencias. Antonio Linares. · `youtube/2025-02-27-ecIqTOs5sIQ.md` · https://www.youtube.com/watch?v=ecIqTOs5sIQ
 - 2026-05-13 · La Cadena 🔒 · `substack/2026-05-13-la-cadena.md` · https://cerebro.10am.pro/go/la-cadena
 - 2026-08-04 · Tesla: El Capex que Wall Street No Sabe Leer 🔒 · `substack/2026-08-04-tesla-el-capex-que-wall-street-no.md` · https://cerebro.10am.pro/go/tesla-el-capex-que-wall-street-no
+- 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 - 2026-11-12 · Chat 10ampro (cerebro) — 2026-11-12 · `chat/chat-cerebro-2026-11-12.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2025-08-20 · Palantir: la Compañía mas Importante de Occidente · `substack/2025-08-20-palantir-la-compania-mas-importante.md` · https://cerebro.10am.pro/go/palantir-la-compania-mas-importante
 - 2025-11-23 · Por Qué la Revolución de AI No Es la Burbuja de las "Punto Com"  · `substack/2025-11-23-por-que-la-revolucion-de-ai-no-es.md` · https://cerebro.10am.pro/go/por-que-la-revolucion-de-ai-no-es
 - 2026-08 · Posts de X @holdmybirra — 2026-08 · `x/2026-08.md` · https://x.com/holdmybirra
-- 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 - 2026-11-14 · ⚡ Episodio Especial: El cisne negro de Jensen Huang. Nvidia · `youtube/2026-11-14-kP67mA_pwjU.md` · https://www.youtube.com/watch?v=kP67mA_pwjU
 - 2025-06-01 · 1 TERAWATT: LA CARRERA ENERGÉTICA DE EE.UU. · `substack/2025-06-01-1-terawatt-la-carrera-energetica.md` · https://cerebro.10am.pro/go/1-terawatt-la-carrera-energetica
 - 2024-11-28 · E125: La nueva guerra fría. Guillermo Valencia. Macrowise & Scale · `youtube/2024-11-28-EW6XALnksjI.md` · https://www.youtube.com/watch?v=EW6XALnksjI
@@ -512,8 +512,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-10-14 · El Dia D en Vivo. 14 de octubre de 2026 · `youtube/2026-10-14-KF3J__PZSxk.md` · https://www.youtube.com/watch?v=KF3J__PZSxk
 - 2025-01-23 · E134: La era del Solopreneur. ¿Cómo cambiar una nómina de 5 personas en agentes de AI? Dario Palacio · `youtube/2025-01-23-3rzUODpb6Oo.md` · https://www.youtube.com/watch?v=3rzUODpb6Oo
 - 2024-11-21 · E124: Aplicando Inteligencia Artificial en 10AMPRO. Con Felipe Aguirre. · `youtube/2024-11-21-DwwDKZPPt9I.md` · https://www.youtube.com/watch?v=DwwDKZPPt9I
-- 2026-11-19 · El problema de las empresas no es tecnológico, es cultural. Adrian Mastronardi. E232 · `youtube/2026-11-19-BHSfw6dmCCw.md` · https://www.youtube.com/watch?v=BHSfw6dmCCw
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
+- 2026-11-19 · El problema de las empresas no es tecnológico, es cultural. Adrian Mastronardi. E232 · `youtube/2026-11-19-BHSfw6dmCCw.md` · https://www.youtube.com/watch?v=BHSfw6dmCCw
 - 2026-06-09 · El Primer Cliente Que No Respira (2nda parte) 🔒 · `substack/2026-06-09-el-primer-cliente-que-no-respira.md` · https://cerebro.10am.pro/go/el-primer-cliente-que-no-respira
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2024-07-11 · E102: Entre Matrix y Nostradamus. Camilo Botero · `youtube/2024-07-11-quDaRVKfNSo.md` · https://www.youtube.com/watch?v=quDaRVKfNSo
@@ -558,7 +558,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-10-09 · La cuenta regresiva. Última previa al Día D: geopolítica, energía y elecciones en Estados Unidos. 📱 · `youtube/2026-10-09-oZEJJOvUKBs.md` · https://www.youtube.com/watch?v=oZEJJOvUKBs
 - 2025-11-14 · ¿Qué pasaría si Colombia crece al 10% por 10 años? · `substack/2025-11-14-que-pasaria-si-colombia-crece-al.md` · https://cerebro.10am.pro/go/que-pasaria-si-colombia-crece-al
 
-### colombia (305)
+### colombia (306)
 - 2026-03-09 · Live: Elecciones congreso de Colombia 2026. · `youtube/2026-03-09-Gi91aAEauHU.md` · https://www.youtube.com/watch?v=Gi91aAEauHU
 - 2026-08-13 · Live: Menos pitch, más dinero. Ana María Osorio & Ricardo Peláez. Conexión Summit. · `youtube/2026-08-13-H0w-WgHHKjg.md` · https://www.youtube.com/watch?v=H0w-WgHHKjg
 - 2025-08-28 · E168: La urgencia de la Colombia ganadora. Sebastián Salazar. Estrategia Emergente · `youtube/2025-08-28-FykuBZB69KU.md` · https://www.youtube.com/watch?v=FykuBZB69KU
@@ -639,12 +639,12 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-02-13 · E138: ¿Cómo activar D.O.G.E en Colombia?. Mauricio Cardenas · `youtube/2025-02-13-A0mh0i4RauM.md` · https://www.youtube.com/watch?v=A0mh0i4RauM
 - 2026-06-18 · E213: SpaceX. El mayor IPO de la última década y lo que significa para los portafolios de inversión. · `youtube/2026-06-18-Bclu6jOdid4.md` · https://www.youtube.com/watch?v=Bclu6jOdid4
 - 2026-07-13 · ⚡ Episodio Especial 04: Evento en vivo - Episodio 200. Ongoing Medellín. · `youtube/2026-07-13-xYI3jNhSPC0.md` · https://www.youtube.com/watch?v=xYI3jNhSPC0
+- 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 - 2026-08-30 · La Tesis Alquilada · `substack/2026-08-30-la-tesis-alquilada.md` · https://cerebro.10am.pro/go/la-tesis-alquilada
 - 2026-08-13 · E220: Solo invertimos donde exista impacto económico. VeroNorte · `youtube/2026-08-13-51LweNLGXh4.md` · https://www.youtube.com/watch?v=51LweNLGXh4
 - 2026-09-24 · El Día D - La Previa 📱 · `youtube/2026-09-24-ZQNgnwr8FD4.md` · https://www.youtube.com/watch?v=ZQNgnwr8FD4
 - 2026-09-24 · El Día D - La Previa · `youtube/2026-09-24-i4ST73gS5yA.md` · https://www.youtube.com/watch?v=i4ST73gS5yA
 - 2025-12-13 · Recalibrando el Algoritmo del 10x · `substack/2025-12-13-recalibrando-el-algoritmo-del-10x.md` · https://cerebro.10am.pro/go/recalibrando-el-algoritmo-del-10x
-- 2026-03-03 · El Sistema Operativo de los Agentes de IA Vale $225B — Y Casi Nadie Lo Está Mirando 🔒 · `substack/2026-03-03-si-yo-fuera-un-agente-el-portafolio.md` · https://cerebro.10am.pro/go/si-yo-fuera-un-agente-el-portafolio
 
 ### memecoins (16)
 - 2024-06-27 · E100: Joe McCann Asymmetric. In Colombia a rancher sold cows to buy Solana. · `youtube/2024-06-27-YCDVQ66idbw.md` · https://www.youtube.com/watch?v=YCDVQ66idbw
@@ -664,7 +664,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-04-09 · Chat 10ampro (cerebro) — 2024-04-09 · `chat/chat-cerebro-2024-04-09.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra
 
-### energia (206)
+### energia (207)
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2026-11-05 · La era de los ⚡️ Gigavatios: Por qué los megas ya no alcanzan. E230 · `youtube/2026-11-05-SyDYxjhPH2M.md` · https://www.youtube.com/watch?v=SyDYxjhPH2M
 - 2025-06-19 · E158: Los países ricos ya eligieron: ⚛️ Energía Nuclear . Lisandro Pérez 🇦🇷 · `youtube/2025-06-19-wXSM3Qb3eC4.md` · https://www.youtube.com/watch?v=wXSM3Qb3eC4
@@ -720,6 +720,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## Substack (todos)
 
+- 2026-11-29 · 22 Ideas para los Próximos 10 Años 🔒 · `substack/2026-11-29-22-ideas-para-los-proximos-10-anos.md` · https://cerebro.10am.pro/go/22-ideas-para-los-proximos-10-anos · temas: colombia, energia
 - 2026-11-27 · ¿Vendiste IA en pánico? La IA se cayó en bolsa. Yo sigo pagando cada mes. ¿Dónde está la burbuja? 🔒 · `substack/2026-11-27-vendiste-ia-en-panico-la-ia-se-cayo.md` · https://cerebro.10am.pro/go/vendiste-ia-en-panico-la-ia-se-cayo
 - 2026-11-21 · ¿Qué Está Pasando con Solana? 🔒 · `substack/2026-11-21-que-esta-pasando-con-solana.md` · https://cerebro.10am.pro/go/que-esta-pasando-con-solana · temas: SOL, tokenizacion, memecoins
 - 2026-11-14 · ⚡ Episodio Especial: El cisne negro de Jansen Huang. Nvidia · `substack/2026-11-14-episodio-especial-el-cisne-negro.md` · https://cerebro.10am.pro/go/episodio-especial-el-cisne-negro
