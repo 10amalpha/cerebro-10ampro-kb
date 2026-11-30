@@ -144,6 +144,10 @@ Jordi tiene buenos insights a nivel macro.
 
 **Hernán:** PLTR esta teniendo unos swings muy interesantes
 
+**Eduardo Llopis:** Estoy usando Instinct para organizar el correo y el calendario desde WhatsApp y me está viniendo muy bien. Me han dado 50 invitaciones extra (me quedan 60), por si queréis probarlo: https://app.instinct.com/invite
+
+**Eduardo Llopis:** por si alguno le faltó
+
 **Hernán:** estas muy utiles los mics.. en serio para q los sigan subiendo
 
 **Hernán:** pues en el reply

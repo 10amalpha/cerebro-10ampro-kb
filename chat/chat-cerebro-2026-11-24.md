@@ -53,9 +53,17 @@ Necesitamos a Terminator ya!
 
 **Hernán:** q buen post @[miembro] HODL $PLTR max level.. https://x.com/alc2022/status/2125211800199119000
 
+**Antonio Linares:** Esta dinamica es bastante complicada
+
+**Antonio Linares:** Not great for the frontier
+
+**Antonio Linares:** Great for Palantir
+
 **Hernán:** His thesis: the post-trained model is a commodity. The workflow is the moat.
 
 **Hernán:** esto mismo lo djio Adrian M... el CTO de Habi.. en un podcast q hicimos
+
+**Antonio Linares:** Tough
 
 **Hernán:** y con esto PBC..
 
@@ -72,6 +80,8 @@ Necesitamos a Terminator ya!
 **Alejandro Perez:** Debería ser "Mandatory quota for self made extremely successful directors." Esa basura de DEI si causó muchos problemas en el mundo. Es lo más ilógico que existe.
 
 **Hernán:** DLMMS
+
+**Antonio Linares:** No tengo planes de hacer eso, pero como poco el token economy hay que entenderlo bien
 
 **Hernán:** https://x.com/kevinnbass/status/2125098838587330898
 
@@ -127,7 +137,11 @@ Necesitamos a Terminator ya!
 
 **Hernán:** Claro q es mas rapido breB de a $3M x dia q esperar el correo se verificacion de PSE o escribir en bancolombia clave dinamica, la del cajero, la del sitio… confirmar dispositivo.. etc
 
+**Gabriel Santos:** Hay que acabar con esos topes artificialmente bajos que imponen de manera unilateral algunas entidades bancarias. La regulación establece topes mucho más altos para bre b. Un pequeño palo en la rueda para limitar el movimiento de clientes hacia bre b
+
 **Dario Palacio:** @[miembro], clave eso!
+
+**Gabriel Santos:** Hoy la regulación establece un tope máximo de aprox 12 millones de pesos POR TRANSACCIÓN. Y algunos bancos limitan el uso de bre b a 3 millones por día. Se que Banrep nos está escuchando para enfrentar ese reto.
 
 **Dario Palacio:** https://x.com/safossatti/status/2125233480749695362
 
@@ -223,6 +237,8 @@ A pero regreso..
 **Hernán:** q papayazo.. tan brutal.. https://x.com/alc2022/status/2125264501696082000
 
 **Hernán:** entender velocidad de ontologia es la clave.. y enteder pq la data es el asset es fundamental.. y ese patron se ve en un monton de cosas.. como los videos de los tesla etc
+
+**Antonio Linares:** No es poco 🤣
 
 **Hernán:** ☢️☢️☢️ buy call $HIMS ☢️☢️☢️
 

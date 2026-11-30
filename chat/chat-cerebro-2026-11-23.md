@@ -50,6 +50,8 @@ However, some of this is headline premium baked in -- the launch of Google's Neo
 
 **Hernán:** @[miembro]  https://www.evenrealities.com/smart-glasses
 
+**Hector Casado:** Nvidia reinstates Jensen
+
 **gordo Barato:** https://x.com/stocksavvyshay/status/2124865145042317663
 
 **Hernán:** salvaje ese move
@@ -65,6 +67,8 @@ However, some of this is headline premium baked in -- the launch of Google's Neo
 **Hernán:** esta mañana borre un montón de gente del chat.. los q se quedan sin tesis y los agarra el ataque del chihuahua epileptico
 
 **Hernán:** los mismos q van a volver pq ya viene el santa rally
+
+**Hector Casado:** Jajajaja
 
 **Hernán:** funciono
 

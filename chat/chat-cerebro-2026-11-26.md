@@ -48,6 +48,8 @@ https://docs.fcc.gov/public/attachments/DOC-427572A1.pdf
 
 **Alejandro Perez:** Esto es lo más psicodélico que he visto.... drop the anchor!!!! WOWWWWW
 
+**Romano Arango:** Ahora sí o sí hay que abrir un Trump account.
+
 **Hernán:** DLMMS
 
 **gordo Barato:** https://x.com/godsystemsmd/status/2125949601861541920

@@ -42,6 +42,8 @@ chat: "10ampro WhatsApp (cerebro.10am.pro)"
 
 **Hernán:** https://x.com/thesupermannx/status/2126213973125259600
 
+**Romano Arango:** Done
+
 **Camilo Botero:** Pillen Extropic, del portafolio nuestro. Va por esta misma línea. Computación termodinámica:
 
 https://extropic.ai/
@@ -97,6 +99,12 @@ https://extropic.ai/
 You are the CEO of your own health. FIN.
 
 **Andrés Felipe Arias:** Sin pánico en el drawdown, sin alebreste en el rally… es saber romper vínculos emocionales con el mercado. Pero de verdad. Es lo bueno de haber pasado por Hades
+
+**Juan Diego Pipo:** Ya me vi el pod. Mucho nivel.  Usen el link 🔗 Pure Gold!!!
+
+**Juan Diego Pipo:** Aquí donde la dentista.  Vi esta escultura.  Premonición?!?
+
+**Juan Diego Pipo:** Aquí donde la dentista.  Vi esta escultura.  Premonición?!?
 
 **Hernán:** PhD en ese tema si sos..
 

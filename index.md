@@ -293,7 +293,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-01 · Posts de X @holdmybirra — 2026-01 · `x/2026-01.md` · https://x.com/holdmybirra
 - 2026-02-19 · E195: $STKE CTO: Why Validators Are the Real Power Plants of Crypto (4M SOL, Speed & Space?). · `youtube/2026-02-19-SbTDhH90CXA.md` · https://www.youtube.com/watch?v=SbTDhH90CXA
 
-### NVDA (39)
+### NVDA (40)
 - 2025-11-06 · E178: La era de la abundancia. Gerardo Delgado / Nvidia · `youtube/2025-11-06-QgWVt-cLwHs.md` · https://www.youtube.com/watch?v=QgWVt-cLwHs
 - 2024-11-04 · Chat 10ampro (cerebro) — 2024-11-04 · `chat/chat-cerebro-2024-11-04.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2023-04-21 · E37: Nvidia, la compañía detrás de la inteligencia artificial de ChatGPT y los  efectos de Marvel. · `youtube/2023-04-21-017G3m4LECc.md` · https://www.youtube.com/watch?v=017G3m4LECc
@@ -423,7 +423,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-08-26 · GDP 04: Bessent activa el Bullrun · `youtube/2026-08-26-yy3eEXTUy50.md` · https://www.youtube.com/watch?v=yy3eEXTUy50
 - 2026-01 · Posts de X @holdmybirra — 2026-01 · `x/2026-01.md` · https://x.com/holdmybirra
 
-### geopolitica (216)
+### geopolitica (217)
 - 2025-04-08 · 10AM Pro Live:  Las tarifas de Estados Unidos y su impacto. Equipo 10AMPRO · `youtube/2025-04-08-I0rx4-NZdnQ.md` · https://www.youtube.com/watch?v=I0rx4-NZdnQ
 - 2026-03-19 · E200: Irán 🇮🇷 , petróleo🛢️, dólar 💵 y drones. Hernán, Darío, Guillermo, Andrés Felipe y El Gordo. · `youtube/2026-03-19-QbS-TGwMuw0.md` · https://www.youtube.com/watch?v=QbS-TGwMuw0
 - 2026-04-16 · E204: 🇮🇷 Irán, Donald Trump y El Estrecho de Ormuz. · `youtube/2026-04-16-HhBfwrQyvwA.md` · https://www.youtube.com/watch?v=HhBfwrQyvwA
@@ -1205,10 +1205,10 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-11-29 · Chat 10ampro (cerebro) — 2026-11-29 · `chat/chat-cerebro-2026-11-29.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: IA, BTC, geopolitica
 - 2026-11-28 · Chat 10ampro (cerebro) — 2026-11-28 · `chat/chat-cerebro-2026-11-28.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: IA, geopolitica, HOOD, SOL, colombia
 - 2026-11-27 · Chat 10ampro (cerebro) — 2026-11-27 · `chat/chat-cerebro-2026-11-27.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: IA, SOL, BTC, TSLA
-- 2026-11-26 · Chat 10ampro (cerebro) — 2026-11-26 · `chat/chat-cerebro-2026-11-26.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: IA, SOL, HOOD
+- 2026-11-26 · Chat 10ampro (cerebro) — 2026-11-26 · `chat/chat-cerebro-2026-11-26.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: IA, SOL, HOOD, geopolitica
 - 2026-11-25 · Chat 10ampro (cerebro) — 2026-11-25 · `chat/chat-cerebro-2026-11-25.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: PLTR, HIMS, tesis_10x, macro
 - 2026-11-24 · Chat 10ampro (cerebro) — 2026-11-24 · `chat/chat-cerebro-2026-11-24.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: macro, geopolitica, BTC, IA, PLTR, HIMS
-- 2026-11-23 · Chat 10ampro (cerebro) — 2026-11-23 · `chat/chat-cerebro-2026-11-23.md` · (chat privado, sin URL: cita Substack/YouTube)
+- 2026-11-23 · Chat 10ampro (cerebro) — 2026-11-23 · `chat/chat-cerebro-2026-11-23.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: NVDA
 - 2026-11-22 · Chat 10ampro (cerebro) — 2026-11-22 · `chat/chat-cerebro-2026-11-22.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: IA, NVDA, macro, geopolitica, TSLA
 - 2026-11-21 · Chat 10ampro (cerebro) — 2026-11-21 · `chat/chat-cerebro-2026-11-21.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: SOL, ETH, macro, IA, TSLA, HIMS
 - 2026-11-20 · Chat 10ampro (cerebro) — 2026-11-20 · `chat/chat-cerebro-2026-11-20.md` · (chat privado, sin URL: cita Substack/YouTube) · temas: NVDA, geopolitica, SpaceX, macro

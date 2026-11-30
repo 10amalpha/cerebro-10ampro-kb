@@ -97,13 +97,21 @@ OPTION: $10,000 (0 votes)
 
 **Hernán:** por eso no dormis.. eso de blue light.. pero buen setup..
 
+**Hector Casado:** Tienes codigo?
+
 **Andrés Felipe Arias:** No better time to be alive que este!
 
 **Hernán:** me llego por email
 
+**Andres Cardona:** Generando código, ya tenemos proyectos (no todos, solo una fracción del portafolio) en los que el developer no tira una sola línea, pero eso significa suscripción + tokens
+
 **Hernán:** como developer OK.. toda la empresa.. o solo vos.. y plataforma se te traga todo?
 
+**Andres Cardona:** Solo 2 equipos de desarrollo
+
 **Hernán:** yo si peco de minimalismo.. absoluto.. solo el mac y ya...
+
+**German Corredor:** Yo el Mac y una pantalla adicional. El MacBook Air es una maquinota
 
 **Hernán:** https://x.com/aGim_asf/status/2127018724003643403
 
@@ -112,6 +120,8 @@ OPTION: $10,000 (0 votes)
 **Hernán:** … mucho hallucinating tns toco decirle al chief q me los organizara.. tips asi son muy practicos
 
 **Hernán:** DLMMS
+
+**German Corredor:** Un tip: si tienes a los bots hablando entre ellos, eso traga tokens como loco. Es decirle al Jefe o Chief que optimice el consumo de tokens. Es más, el bot que compartió @[miembro], Consultor, ese es muy bueno para organizar todo por detrás
 
 **Hernán:** para mi esta es la herramienta mas increible de todas.. las mas, mas
 
