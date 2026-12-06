@@ -10,7 +10,7 @@ Se actualiza solo todos los días.
 
 | Carpeta | Contenido |
 |---|---|
-| `substack/` | 178 posts de [10am.pro](https://www.10am.pro), texto completo (59 son exclusivos para suscriptores y llevan `paywalled: true`) |
+| `substack/` | 178 posts de [10am.pro](https://www.10am.pro), texto completo (54 son exclusivos para suscriptores y llevan `paywalled: true`) |
 | `youtube/` | 292 episodios y lives del canal [@10ampro](https://www.youtube.com/@10ampro) con transcripción |
 | `x/` | 2135 posts de [@holdmybirra](https://x.com/holdmybirra), un archivo por mes (desde dic. 2025) |
 | `chat/` | 401 notas diarias del chat de WhatsApp de 10ampro, anonimizadas: solo mensajes de Hernán y miembros autorizados, sin nombres ni teléfonos de otros miembros |
