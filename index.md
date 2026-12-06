@@ -4,13 +4,13 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 177 posts de Substack (58 exclusivos para suscriptores), 289 episodios de YouTube, 2125 posts de X en 13 archivos mensuales, 401 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 178 posts de Substack (59 exclusivos para suscriptores), 290 episodios de YouTube, 2135 posts de X en 13 archivos mensuales, 401 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
 ## Por tema / ticker
 
-### BTC (278)
+### BTC (279)
 - 2025-04-10 · E148: Solana Vs Bitcoin. Equipo 10AMPRO · `youtube/2025-04-10-HwRhmWnO7ss.md` · https://www.youtube.com/watch?v=HwRhmWnO7ss
 - 2024-08-22 · E108: ¡Bitcoin, la vacuna contra el corralito! Equipo 10AMPRO · `youtube/2024-08-22-zCmyQyVPdqk.md` · https://www.youtube.com/watch?v=zCmyQyVPdqk
 - 2025-06-05 · E156: El último Bitcoin. Equipo 10AMPRO · `youtube/2025-06-05-7YN24s8Ipg0.md` · https://www.youtube.com/watch?v=7YN24s8Ipg0
@@ -37,7 +37,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-04-08 · 10AM Pro Live:  Las tarifas de Estados Unidos y su impacto. Equipo 10AMPRO · `youtube/2025-04-08-I0rx4-NZdnQ.md` · https://www.youtube.com/watch?v=I0rx4-NZdnQ
 - 2025-06-08 · El Circo de los Titanes, Trump vs Musk · `substack/2025-06-08-el-circo-de-los-titanes-trump-vs.md` · https://cerebro.10am.pro/go/el-circo-de-los-titanes-trump-vs
 
-### SOL (339)
+### SOL (340)
 - 2025-04-10 · E148: Solana Vs Bitcoin. Equipo 10AMPRO · `youtube/2025-04-10-HwRhmWnO7ss.md` · https://www.youtube.com/watch?v=HwRhmWnO7ss
 - 2024-02-16 · E81: Hackathon Solana Colombia. Episodio Medellín. Alex Ramírez. · `youtube/2024-02-16-5Hbv_Lwn8is.md` · https://www.youtube.com/watch?v=5Hbv_Lwn8is
 - 2026-01-10 · Sol Strategies: Como Microstrategy pero en Solana y con mas Utilidad · `substack/2026-01-10-sol-strategies-como-microstrategy.md` · https://cerebro.10am.pro/go/sol-strategies-como-microstrategy
@@ -49,6 +49,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2023-07-21 · E50: El padrino del conocimiento ALPHA, Joe McCann, fundador de Node.JS y Asymmetric Capital. · `youtube/2023-07-21-SHEyv89MvM4.md` · https://www.youtube.com/watch?v=SHEyv89MvM4
 - 2024-05-16 · E94: Santiago R Santos, uno de los primeros inversionistas en Ethereum. · `youtube/2024-05-16-12vfWFpXItw.md` · https://www.youtube.com/watch?v=12vfWFpXItw
 - 2026-10-24 · ⚡️ El Día D. Joe McCann: Solana más IA · `youtube/2026-10-24-cAzFArF_vuY.md` · https://www.youtube.com/watch?v=cAzFArF_vuY
+- 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY
 - 2026-04-27 · De $21M a $3.7B en un Sábado  🔒 · `substack/2026-04-27-cuando-wall-street-duerme.md` · https://cerebro.10am.pro/go/cuando-wall-street-duerme
 - 2025-06-08 · El Circo de los Titanes, Trump vs Musk · `substack/2025-06-08-el-circo-de-los-titanes-trump-vs.md` · https://cerebro.10am.pro/go/el-circo-de-los-titanes-trump-vs
 - 2025-11-29 · Los Memecoins Fueron el Stress-test; Aquí van los Tokens de Solana donde Sí Estoy Acumulando · `substack/2025-11-29-los-memecoins-fueron-el-stress-test.md` · https://cerebro.10am.pro/go/los-memecoins-fueron-el-stress-test
@@ -62,9 +63,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2023-01-06 · E21: El mundo #crypto se enloquece con #bonk. Jugando y ganando #dinero con #blockchain #solana · `youtube/2023-01-06-e6X31OI7Ihs.md` · https://www.youtube.com/watch?v=e6X31OI7Ihs
 - 2024-07-25 · E104: ¿Qué es un validador en crypto y cómo vivir de ello?. Juan Andrés Calderón · `youtube/2024-07-25-lJHhwA7eKkQ.md` · https://www.youtube.com/watch?v=lJHhwA7eKkQ
 - 2024-08-22 · E108: ¡Bitcoin, la vacuna contra el corralito! Equipo 10AMPRO · `youtube/2024-08-22-zCmyQyVPdqk.md` · https://www.youtube.com/watch?v=zCmyQyVPdqk
-- 2026-12-02 · Solana: la tesis maestra (la tubería del dinero) $SOL · `youtube/2026-12-02-eUmJadXSAmE.md` · https://www.youtube.com/watch?v=eUmJadXSAmE
 
-### TSLA (210)
+### TSLA (211)
 - 2024-05-31 · E96: Tesla, pura energía. Antonio Linares · `youtube/2024-05-31-4ueITmEGCto.md` · https://www.youtube.com/watch?v=4ueITmEGCto
 - 2025-07-06 · Tesla Será la Compañía mas Valiosa del Mundo · `substack/2025-07-06-tesla-sera-la-compania-mas-valiosa.md` · https://cerebro.10am.pro/go/tesla-sera-la-compania-mas-valiosa
 - 2026-08-04 · Tesla: El Capex que Wall Street No Sabe Leer 🔒 · `substack/2026-08-04-tesla-el-capex-que-wall-street-no.md` · https://cerebro.10am.pro/go/tesla-el-capex-que-wall-street-no
@@ -118,7 +118,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-03-10 · Chat 10ampro (cerebro) — 2024-03-10 · `chat/chat-cerebro-2024-03-10.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2025-05-04 · Señales vs Ruido y La Trilogia que me Mantiene Pobre · `substack/2025-05-04-senales-vs-ruido-y-la-trilogia-que.md` · https://cerebro.10am.pro/go/senales-vs-ruido-y-la-trilogia-que
 
-### PLTR (170)
+### PLTR (171)
 - 2025-08-20 · Palantir: la Compañía mas Importante de Occidente · `substack/2025-08-20-palantir-la-compania-mas-importante.md` · https://cerebro.10am.pro/go/palantir-la-compania-mas-importante
 - 2026-03-09 ·  Lo Que Emil Michael Reveló Sobre Palantir, Maduro y el Pentágono 🔒 · `substack/2026-03-09-palantir-vs-todos.md` · https://cerebro.10am.pro/go/palantir-vs-todos
 - 2026-06-17 · Velocidad de Ontología 🔒 · `substack/2026-06-17-el-dia-que-entendi-por-que-compre.md` · https://cerebro.10am.pro/go/el-dia-que-entendi-por-que-compre
@@ -293,7 +293,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-01 · Posts de X @holdmybirra — 2026-01 · `x/2026-01.md` · https://x.com/holdmybirra
 - 2026-02-19 · E195: $STKE CTO: Why Validators Are the Real Power Plants of Crypto (4M SOL, Speed & Space?). · `youtube/2026-02-19-SbTDhH90CXA.md` · https://www.youtube.com/watch?v=SbTDhH90CXA
 
-### NVDA (42)
+### NVDA (43)
 - 2025-11-06 · E178: La era de la abundancia. Gerardo Delgado / Nvidia · `youtube/2025-11-06-QgWVt-cLwHs.md` · https://www.youtube.com/watch?v=QgWVt-cLwHs
 - 2024-11-04 · Chat 10ampro (cerebro) — 2024-11-04 · `chat/chat-cerebro-2024-11-04.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2023-04-21 · E37: Nvidia, la compañía detrás de la inteligencia artificial de ChatGPT y los  efectos de Marvel. · `youtube/2023-04-21-017G3m4LECc.md` · https://www.youtube.com/watch?v=017G3m4LECc
@@ -311,6 +311,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-11-23 · Por Qué la Revolución de AI No Es la Burbuja de las "Punto Com"  · `substack/2025-11-23-por-que-la-revolucion-de-ai-no-es.md` · https://cerebro.10am.pro/go/por-que-la-revolucion-de-ai-no-es
 - 2026-08 · Posts de X @holdmybirra — 2026-08 · `x/2026-08.md` · https://x.com/holdmybirra
 - 2026-11-14 · ⚡ Episodio Especial: El cisne negro de Jensen Huang. Nvidia · `youtube/2026-11-14-kP67mA_pwjU.md` · https://www.youtube.com/watch?v=kP67mA_pwjU
+- 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY
 - 2025-06-01 · 1 TERAWATT: LA CARRERA ENERGÉTICA DE EE.UU. · `substack/2025-06-01-1-terawatt-la-carrera-energetica.md` · https://cerebro.10am.pro/go/1-terawatt-la-carrera-energetica
 - 2024-11-28 · E125: La nueva guerra fría. Guillermo Valencia. Macrowise & Scale · `youtube/2024-11-28-EW6XALnksjI.md` · https://www.youtube.com/watch?v=EW6XALnksjI
 - 2026-02-05 · E192: Duolingo no es una app: es la IA que está redefiniendo cómo aprendemos. Antonio Linares · `youtube/2026-02-05-7dMgmo76Dqw.md` · https://www.youtube.com/watch?v=7dMgmo76Dqw
@@ -318,9 +319,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-11-20 · Chat 10ampro (cerebro) — 2026-11-20 · `chat/chat-cerebro-2026-11-20.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2025-04-06 · La tesis del 10x de 10ampro · `substack/2025-04-06-la-tesis-del-10x-de-10ampro.md` · https://cerebro.10am.pro/go/la-tesis-del-10x-de-10ampro
 - 2025-06-22 · El Estímulo Infinito: Cómo EE.UU. Hackeó el Sistema Fiscal · `substack/2025-06-22-el-estimulo-infinito-como-eeuu-hackeo.md` · https://cerebro.10am.pro/go/el-estimulo-infinito-como-eeuu-hackeo
-- 2025-08-31 · Colossus: la guerra de la IA se gana con logística · `substack/2025-08-31-colossus-la-guerra-de-la-ia-se-gana.md` · https://cerebro.10am.pro/go/colossus-la-guerra-de-la-ia-se-gana
 
-### SpaceX (77)
+### SpaceX (79)
 - 2025-11-08 · SpaceX: La Compañía más Importante de la Tierra · `substack/2025-11-08-spacex-el-elevador-que-redefine-el.md` · https://cerebro.10am.pro/go/spacex-el-elevador-que-redefine-el
 - 2026-08-11 · SpaceX Encontró un Negocio Más Grande que los Cohetes 🔒 · `substack/2026-08-11-spacex-el-negocio-de-computo-crece.md` · https://cerebro.10am.pro/go/spacex-el-negocio-de-computo-crece
 - 2026-05-14 · El Golfo de Urabá: ¿el próximo puerto espacial de SpaceX? · `substack/2026-05-14-el-golfo-de-uraba-el-proximo-puerto.md` · https://cerebro.10am.pro/go/el-golfo-de-uraba-el-proximo-puerto
@@ -477,7 +477,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-08-18 · Dia 1: 10AMPRO en Conexión Summit Medellin 2026. · `youtube/2026-08-18-dktdgiSND8s.md` · https://www.youtube.com/watch?v=dktdgiSND8s
 - 2026-09-10 · $SOL gana el corto, $HOOD gana en la distribución - Santiago Santos. Nos vemos en el Día D. #224 · `youtube/2026-09-10--4g59XpuuZY.md` · https://www.youtube.com/watch?v=-4g59XpuuZY
 
-### tokenizacion (34)
+### tokenizacion (35)
 - 2026-09-09 ·  La Creación de un Primitive Nuevo. 🔒 · `substack/2026-09-09-la-creacion-de-un-primitive-nuevo.md` · https://cerebro.10am.pro/go/la-creacion-de-un-primitive-nuevo
 - 2025-09-04 · E169: Quien sepa gobernar tokens y electrones, gobernará el futuro. Gabriel Merlo 🇪🇸 · `youtube/2025-09-04-JdZCcg7QtLA.md` · https://www.youtube.com/watch?v=JdZCcg7QtLA
 - 2026-07-08 · Solana ya tiene el 97% del mercado mundial de acciones tokenizadas.  🔒 · `substack/2026-07-08-solana-ya-tiene-el-97-del-mercado.md` · https://cerebro.10am.pro/go/solana-ya-tiene-el-97-del-mercado
@@ -494,6 +494,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-05-25 · El divorcio monetario: por qué la nueva guerra es contra los bonos y el refugio es Bitcoin · `substack/2025-05-25-el-divorcio-monetario-por-que-la.md` · https://cerebro.10am.pro/go/el-divorcio-monetario-por-que-la
 - 2025-12-25 · E186: 171 % de retorno en el 2025: ¿cómo lo hicimos?. Equipo 10AMPRO · `youtube/2025-12-25-A88-_-LAlh8.md` · https://www.youtube.com/watch?v=A88-_-LAlh8
 - 2026-10-14 · El Dia D en Vivo. 14 de octubre de 2026 · `youtube/2026-10-14-KF3J__PZSxk.md` · https://www.youtube.com/watch?v=KF3J__PZSxk
+- 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY
 - 2025-10-25 · The Everything Code  · `substack/2025-10-25-the-everything-code.md` · https://cerebro.10am.pro/go/the-everything-code
 - 2025-12-21 · 🔥💃 Firedancer: La Reingeniería que Lleva a Solana al Límite de la Física · `substack/2025-12-21-firedancer-la-reingenieria-que-lleva.md` · https://cerebro.10am.pro/go/firedancer-la-reingenieria-que-lleva
 - 2026-02-17 · Robinhood: El Puente Se Construye Más Rápido de lo que Pensé 🔒 · `substack/2026-02-17-robinhood-el-puente-se-construye.md` · https://cerebro.10am.pro/go/robinhood-el-puente-se-construye
@@ -502,9 +503,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 - 2025-07-20 · Solana: El Destino Inevitable de los $700 Trillones en Mercados de Capital de Internet · `substack/2025-07-20-solana-el-destino-inevitable-de-los.md` · https://cerebro.10am.pro/go/solana-el-destino-inevitable-de-los
 - 2025-12-06 · 3 Veces 10x: El Método Harada Aplicado para llegar a $US100 Millones · `substack/2025-12-06-3-veces-10x-el-metodo-harada-aplicado.md` · https://cerebro.10am.pro/go/3-veces-10x-el-metodo-harada-aplicado
-- 2026-08-30 · La Tesis Alquilada · `substack/2026-08-30-la-tesis-alquilada.md` · https://cerebro.10am.pro/go/la-tesis-alquilada
 
-### IA (246)
+### IA (248)
 - 2026-03-03 · El Sistema Operativo de los Agentes de IA Vale $225B — Y Casi Nadie Lo Está Mirando 🔒 · `substack/2026-03-03-si-yo-fuera-un-agente-el-portafolio.md` · https://cerebro.10am.pro/go/si-yo-fuera-un-agente-el-portafolio
 - 2026-07-29 · La élite de la inteligencia artificial: cinco trayectorias que están reescribiendo el siglo XXI 🔒 · `substack/2026-07-29-la-elite-de-la-inteligencia-artificial.md` · https://cerebro.10am.pro/go/la-elite-de-la-inteligencia-artificial
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
@@ -526,10 +526,10 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-08-19 · Dia 2 - 10AMPRO en Conexión Summit Medellín 2026 · `youtube/2026-08-19-AMjfjxB4Hc0.md` · https://www.youtube.com/watch?v=AMjfjxB4Hc0
 - 2025-11-06 · E178: La era de la abundancia. Gerardo Delgado / Nvidia · `youtube/2025-11-06-QgWVt-cLwHs.md` · https://www.youtube.com/watch?v=QgWVt-cLwHs
 - 2026-12-03 · ¿Vendiste IA en pánico? La IA se cayó en bolsa. Yo sigo pagando cada mes. ¿Dónde está la burbuja? · `youtube/2026-12-03-X-72pdsEGhg.md` · https://www.youtube.com/watch?v=X-72pdsEGhg
+- 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY
 - 2026-09-23 · Elon Musk vs Tony Stark: Cuando la Realidad Supera la Ciencia Ficción  🔒 · `substack/2026-09-23-elon-musk-vs-tony-stark-cuando-la.md` · https://cerebro.10am.pro/go/elon-musk-vs-tony-stark-cuando-la
 - 2024-05-31 · E96: Tesla, pura energía. Antonio Linares · `youtube/2024-05-31-4ueITmEGCto.md` · https://www.youtube.com/watch?v=4ueITmEGCto
 - 2022-12-16 · E18: Novedades AI. ¿Cuál es el verdadero Morgan Freeman? OTTER, mi propia asistente AI. ¿Qué es MEV? · `youtube/2022-12-16-fAXriA9gQHo.md` · https://www.youtube.com/watch?v=fAXriA9gQHo
-- 2025-12-04 · E183: Michael Saylor, BTC y la Burbuja de la Inteligencia Artificial. Análisis Real. Sebastián Toro · `youtube/2025-12-04-BmpA_Tel6-0.md` · https://www.youtube.com/watch?v=BmpA_Tel6-0
 
 ### longevidad (62)
 - 2026-10-14 · El Dia D en Vivo. 14 de octubre de 2026 · `youtube/2026-10-14-KF3J__PZSxk.md` · https://www.youtube.com/watch?v=KF3J__PZSxk
@@ -558,7 +558,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-10-09 · La cuenta regresiva. Última previa al Día D: geopolítica, energía y elecciones en Estados Unidos. 📱 · `youtube/2026-10-09-oZEJJOvUKBs.md` · https://www.youtube.com/watch?v=oZEJJOvUKBs
 - 2025-11-14 · ¿Qué pasaría si Colombia crece al 10% por 10 años? · `substack/2025-11-14-que-pasaria-si-colombia-crece-al.md` · https://cerebro.10am.pro/go/que-pasaria-si-colombia-crece-al
 
-### colombia (309)
+### colombia (310)
 - 2026-03-09 · Live: Elecciones congreso de Colombia 2026. · `youtube/2026-03-09-Gi91aAEauHU.md` · https://www.youtube.com/watch?v=Gi91aAEauHU
 - 2026-08-13 · Live: Menos pitch, más dinero. Ana María Osorio & Ricardo Peláez. Conexión Summit. · `youtube/2026-08-13-H0w-WgHHKjg.md` · https://www.youtube.com/watch?v=H0w-WgHHKjg
 - 2025-08-28 · E168: La urgencia de la Colombia ganadora. Sebastián Salazar. Estrategia Emergente · `youtube/2025-08-28-FykuBZB69KU.md` · https://www.youtube.com/watch?v=FykuBZB69KU
@@ -619,7 +619,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2023-11-24 · E69: Medellín 10X. Cómo multiplicar por 10 el PIB de la ciudad de Medellín - Colombia 🇨🇴 en 5 años. · `youtube/2023-11-24-53WSW_h3eew.md` · https://www.youtube.com/watch?v=53WSW_h3eew
 - 2026-01-12 · E189: La oportunidad Colombia con Venezuela. Alejandro Salazar, Juan Carlos Pinzón. · `youtube/2026-01-12--DR93nEMG0A.md` · https://www.youtube.com/watch?v=-DR93nEMG0A
 
-### portafolio (101)
+### portafolio (102)
 - 2024-09-26 · E114:  🧐 La teoría de los portafolios. Equipo 10AMPRO · `youtube/2024-09-26-eBoxj2wixlI.md` · https://www.youtube.com/watch?v=eBoxj2wixlI
 - 2026-01-22 · E190: Forecast 2026. Hernán Jaramillo, Darío Palacio, Andrés Arias, Guillermo Valencia, El Gordo. · `youtube/2026-01-22-yIPNyvVyApk.md` · https://www.youtube.com/watch?v=yIPNyvVyApk
 - 2025-01-30 · E136: Las predicciones de 10AMPRO para el 2025. Equipo 10AMPRO · `youtube/2025-01-30-4RfzDtrKKnI.md` · https://www.youtube.com/watch?v=4RfzDtrKKnI
@@ -664,7 +664,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-04-09 · Chat 10ampro (cerebro) — 2024-04-09 · `chat/chat-cerebro-2024-04-09.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra
 
-### energia (209)
+### energia (210)
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2026-11-05 · La era de los ⚡️ Gigavatios: Por qué los megas ya no alcanzan. E230 · `youtube/2026-11-05-SyDYxjhPH2M.md` · https://www.youtube.com/watch?v=SyDYxjhPH2M
 - 2025-06-19 · E158: Los países ricos ya eligieron: ⚛️ Energía Nuclear . Lisandro Pérez 🇦🇷 · `youtube/2025-06-19-wXSM3Qb3eC4.md` · https://www.youtube.com/watch?v=wXSM3Qb3eC4
@@ -720,6 +720,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## Substack (todos)
 
+- 2026-12-06 · Data y Electrones 🔒 · `substack/2026-12-06-data-y-electrones.md` · https://cerebro.10am.pro/go/data-y-electrones · temas: IA, SpaceX
 - 2026-12-04 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 🔒 · `substack/2026-12-04-solana-crisis-u-oportunidad-para.md` · https://cerebro.10am.pro/go/solana-crisis-u-oportunidad-para · temas: SOL
 - 2026-11-29 · 22 Ideas para los Próximos 10 Años 🔒 · `substack/2026-11-29-22-ideas-para-los-proximos-10-anos.md` · https://cerebro.10am.pro/go/22-ideas-para-los-proximos-10-anos · temas: colombia, energia
 - 2026-11-27 · ¿Vendiste IA en pánico? La IA se cayó en bolsa. Yo sigo pagando cada mes. ¿Dónde está la burbuja? 🔒 · `substack/2026-11-27-vendiste-ia-en-panico-la-ia-se-cayo.md` · https://cerebro.10am.pro/go/vendiste-ia-en-panico-la-ia-se-cayo
@@ -900,6 +901,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## YouTube (todos)
 
+- 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY · temas: SOL, IA, BTC, colombia, TSLA, portafolio
 - 2026-12-04 · Robinhood: la tesis maestra (la herencia que son $125T va a pasar por una app) · `youtube/2026-12-04--VEiC7cMjTE.md` · https://www.youtube.com/watch?v=-VEiC7cMjTE · temas: HOOD, macro
 - 2026-12-03 · ¿Vendiste IA en pánico? La IA se cayó en bolsa. Yo sigo pagando cada mes. ¿Dónde está la burbuja? · `youtube/2026-12-03-X-72pdsEGhg.md` · https://www.youtube.com/watch?v=X-72pdsEGhg · temas: IA, PLTR, NVDA, TSLA, colombia, tesis_10x
 - 2026-12-02 · Solana: la tesis maestra (la tubería del dinero) $SOL · `youtube/2026-12-02-eUmJadXSAmE.md` · https://www.youtube.com/watch?v=eUmJadXSAmE · temas: SOL, tokenizacion, IA
@@ -1192,7 +1194,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## X (archivos mensuales)
 
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: colombia, SOL, PLTR, TSLA, HIMS, IA
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: SOL, colombia, PLTR, BTC, TSLA, IA
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra · temas: IA, colombia, PLTR, macro, SOL, TSLA
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra · temas: colombia, energia, geopolitica, macro, IA, PLTR
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra · temas: colombia, macro, IA, energia, HOOD, PLTR
