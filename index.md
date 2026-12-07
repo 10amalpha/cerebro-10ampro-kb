@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 178 posts de Substack (54 exclusivos para suscriptores), 292 episodios de YouTube, 2135 posts de X en 13 archivos mensuales, 401 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 178 posts de Substack (54 exclusivos para suscriptores), 294 episodios de YouTube, 2147 posts de X en 13 archivos mensuales, 401 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -374,7 +374,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-02-22 · Chat 10ampro (cerebro) — 2024-02-22 · `chat/chat-cerebro-2024-02-22.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2024-02-24 · Chat 10ampro (cerebro) — 2024-02-24 · `chat/chat-cerebro-2024-02-24.md` · (chat privado, sin URL: cita Substack/YouTube)
 
-### macro (236)
+### macro (237)
 - 2025-09-28 · El Arquitecto Silencioso del Dólar · `substack/2025-09-28-el-arquitecto-silencioso-del-dolar.md` · https://cerebro.10am.pro/go/el-arquitecto-silencioso-del-dolar
 - 2025-12-27 · El Hombre que Está Reprogramando la Economía de Estados Unidos · `substack/2025-12-27-el-hombre-que-esta-reprogramando.md` · https://cerebro.10am.pro/go/el-hombre-que-esta-reprogramando
 - 2025-04-06 · La tesis del 10x de 10ampro · `substack/2025-04-06-la-tesis-del-10x-de-10ampro.md` · https://cerebro.10am.pro/go/la-tesis-del-10x-de-10ampro
@@ -664,7 +664,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-04-09 · Chat 10ampro (cerebro) — 2024-04-09 · `chat/chat-cerebro-2024-04-09.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra
 
-### energia (214)
+### energia (215)
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2026-11-05 · La era de los ⚡️ Gigavatios: Por qué los megas ya no alcanzan. E230 · `youtube/2026-11-05-SyDYxjhPH2M.md` · https://www.youtube.com/watch?v=SyDYxjhPH2M
 - 2025-06-19 · E158: Los países ricos ya eligieron: ⚛️ Energía Nuclear . Lisandro Pérez 🇦🇷 · `youtube/2025-06-19-wXSM3Qb3eC4.md` · https://www.youtube.com/watch?v=wXSM3Qb3eC4
@@ -901,6 +901,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## YouTube (todos)
 
+- 2026-12-07 · Primeros principios: cómo piensa Elon Musk (y cómo puedes copiarlo) · `youtube/2026-12-07-t8hSclk9PBc.md` · https://www.youtube.com/watch?v=t8hSclk9PBc · temas: energia
+- 2026-12-06 · La Dieta de Información: la tesis maestra (qué es, y por qué decide tus decisiones) · `youtube/2026-12-06-VRUF8zA5pGU.md` · https://www.youtube.com/watch?v=VRUF8zA5pGU
 - 2026-12-06 · The City de Londres: Los reyes del caos · `youtube/2026-12-06-_GTgWzgIFIQ.md` · https://www.youtube.com/watch?v=_GTgWzgIFIQ · temas: macro, geopolitica, energia
 - 2026-12-05 · $HIMS: la tesis maestra (no es telemedicina) · `youtube/2026-12-05-VZynyFrhVhc.md` · https://www.youtube.com/watch?v=VZynyFrhVhc · temas: HIMS, longevidad, IA
 - 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY · temas: SOL, IA, BTC, colombia, TSLA, portafolio
@@ -1196,7 +1198,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## X (archivos mensuales)
 
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: SOL, colombia, PLTR, BTC, TSLA, IA
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: SOL, colombia, PLTR, IA, BTC, TSLA
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra · temas: IA, colombia, PLTR, macro, SOL, TSLA
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra · temas: colombia, energia, geopolitica, macro, IA, PLTR
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra · temas: colombia, macro, IA, energia, HOOD, PLTR
