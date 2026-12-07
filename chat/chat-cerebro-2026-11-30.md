@@ -94,3 +94,144 @@ Have reset much better that I imagined
 **Hernán:** q grafica.. mas diciente..
 
 **Hernán:** q grafica.. mas diciente..
+
+**Hernán:** ok uno nuevo: https://dieta.10am.pro/naut
+
+**Hernán:** comprar acciones en ARQ es muy caro.. buffer 5% mas $1 por transacciones
+
+**Hernán:** pero bueno es lo q hay
+
+**Hernán:** y ademas es relento.. esos orders se llena a paso de tortuga
+
+**Nico Fernandez:** Para los colombianos hay un golazo tributario.... Es relento y no muy eficiente. Se llama el MGC (Mercado Global Colombiano).... No es ni colombiano ni global, pero eso es otro tema.
+
+Pero al comprar y vender por ahí el Capital Gain es 0%!! No están todas las que uno quiere, pero se pueden comprar desde colombia... De las que hablamos aquí está Tesla, Google, Amazon, Vernova, Envidia... y un montón de ETF....Ahí les va el listado....
+
+**Nico Fernandez:** Valores listados en MGC (1).xlsx
+
+**gordo Barato:** https://x.com/10ampro/status/2127419127253848122
+
+**gordo Barato:** https://x.com/brivael/status/2127406769781481864
+
+**Hernán:** buena lista..
+
+**Hernán:** y @[miembro] tenemos que grabar esa explicacion q me diste el fin de semana sobre los papas.. cual es la figura q vos usaste con el suegro.. ya se me olvido el nombre
+
+**Nico Fernandez:** Nuda propiedad en herederos y usufructo en cabeza de los mayores, para eficientar impuestos de sucesión
+
+**gordo Barato:** https://x.com/stocksavvyshay/status/2127414659536007533
+
+**gordo Barato:** https://x.com/wolf_financial/status/2127415450556375314
+
+**Nico Fernandez:** Compraste Tesla a USD 380, el día de la compra la TRM estaba a 3100 (COP 1.178.000). Resulta que a los 30 días necesitas la plata y te toca vender. La vendes a USD 360, pero la TRM ya estaba a 3500 (COP 1.260.000). Tenes que pagar renta ordinaria sobre los 82.000 COP por acción, a pesar de haber perdido en dólares.....
+
+Eso se evita comprando y vendiendo por MGC
+
+**Hernán:** https://x.com/DarioAmodei/status/2127395811915145423
+
+**Hernán:** otra vez..
+
+**Hernán:** for AI legislation
+
+**Hernán:** No nos deja ser felices…
+
+**Hernán:** piensen la velocidad a la q pasan cosas aqui.. q es basicamente depreciacion asegurada..
+
+**gordo Barato:** Leí : desesperación acumulada… que también funciona
+
+**gordo Barato:** https://x.com/alc2022/status/2127437811569610945
+
+**Hernán:** Singularity, every company is either a Singularity Scaler or a Singularity Victim. The first victims are the rent extractors, businesses that charge a fee for standing in a bottleneck…. Y por esto la gente no entiende HIMS o DUOL https://x.com/alc2022/status/2127437811569610945
+
+**gordo Barato:** Old
+
+**gordo Barato:** https://x.com/jawwwn/status/2127430277878382905
+
+**Hernán:** Run an organization where emails are only 3 sentences
+
+**Hernán:** Here is my problem.
+
+**Hernán:** Here is what the solution is
+
+**Hernán:** And here are the next steps, if I need resources or help I will address them here
+
+**Hernán:** Vs el tipico reach out latino
+
+**Hernán:** hola….
+
+**Hernán:** Q mas
+
+**Hernán:** Ah
+
+**Hernán:** Y despues su acaso la pregunta
+
+**Fede Suarez:** esta buena esa entrevista
+
+**Hernán:** https://x.com/openrouter/status/2127441848339988867
+
+**Hernán:** https://x.com/shiri_shh/status/2127404013092233718
+
+**gordo Barato:** https://x.com/wolf_financial/status/2127453998072398058
+
+**gordo Barato:** https://x.com/malikbaker_/status/2127417455152877624
+
+**Hernán:** esta vaina es otro nivel, por eso dicen el unico que le va a quitar uno el trabajo es el sepa usar estas herramientas… https://x.com/holdmybirra/status/2127466460469702773
+
+**Hernán:** q descreste Elevenlabs..
+
+**gordo Barato:** Tiene todas las voces e idiomas
+
+**gordo Barato:** Es de locos
+
+**Hernán:** y asi van a ser el resto de semanas.. todo de wow para arriba.. Alejo con su gbrain.. esta semana con la presentacion de Claude, lo de Riemman, uno haciendo cosas faciles como estas…. what a time to be alive.. what a time. https://youtu.be/WHtv0TXVdNU
+
+**Hernán:** hecho con grok... https://grok.com/refer/bot eso si me toco crear otro agent pq [persona] estaba de la lengua
+
+**gordo Barato:** https://x.com/randgroup/status/2127473423786107118
+
+**gordo Barato:** https://x.com/stocksavvyshay/status/2127473595006034218
+
+**gordo Barato:** https://x.com/chamath/status/2127473264322806256
+
+**gordo Barato:** https://x.com/watcherguru/status/2127463569625338277
+
+**Hernán:** todos estan construyendo distribucion pue slo digo por Chamath
+
+**Hernán:** los dos factores limitantes? data + electrones...
+
+**Hernán:** https://x.com/solananew/status/2127450932762017810
+
+**Hernán:** https://x.com/alc2022/status/2127462243180908551
+
+**gordo Barato:** https://x.com/nuclearhazelnut/status/2127468642627383430
+
+**Hernán:** https://x.com/alc2022/status/2127489392457781345
+
+**Hernán:** como traga de ruido el mercado: https://x.com/nadertheory/status/2127330019072528764
+
+**gordo Barato:** https://x.com/marionawfal/status/2127502157805203703
+
+**gordo Barato:** https://x.com/10ampro/status/2127505498261852171
+
+**gordo Barato:** https://x.com/marcvidal/status/2127494196973957541
+
+**gordo Barato:** https://x.com/dogeofficialceo/status/2127456507935838695
+Jajaja
+
+**Hernán:** otro que insufrible
+
+**Hernán:** yo voy para la misma ruta.. https://x.com/rajgokal/status/2127494487442354394
+
+**gordo Barato:** https://x.com/a16z/status/2127515529670005244
+
+**Hernán:** https://x.com/CoinDesk/status/2127485315329953934
+
+**gordo Barato:** https://x.com/atomsnotbits/status/2127518869460046228
+
+**Nathanel Serebrenik:** https://x.com/jaravis/status/2125302028062822491
+
+**Nathanel Serebrenik:** Estas noticias me parecen tremendas
+
+**Nico Fernandez:** https://nicolasfernandezgiraldo.substack.com/p/cajas-de-descompensacion-familiar
+
+**Hernán:** https://x.com/jackprescottx/status/2127496777968623846
