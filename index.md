@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 178 posts de Substack (54 exclusivos para suscriptores), 294 episodios de YouTube, 2147 posts de X en 13 archivos mensuales, 408 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 179 posts de Substack (55 exclusivos para suscriptores), 294 episodios de YouTube, 2156 posts de X en 13 archivos mensuales, 408 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -720,6 +720,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## Substack (todos)
 
+- 2026-12-07 · Las tesis de 10am explicadas en videos de 10 minutos cada una 🔒 · `substack/2026-12-07-las-tesis-de-10am-explicadas-en-videos.md` · https://cerebro.10am.pro/go/las-tesis-de-10am-explicadas-en-videos
 - 2026-12-06 · Data y Electrones 🔒 · `substack/2026-12-06-data-y-electrones.md` · https://cerebro.10am.pro/go/data-y-electrones · temas: IA, SpaceX, TSLA, HIMS, PLTR, longevidad
 - 2026-12-04 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `substack/2026-12-04-solana-crisis-u-oportunidad-para.md` · https://cerebro.10am.pro/go/solana-crisis-u-oportunidad-para
 - 2026-11-29 · 22 Ideas para los Próximos 10 Años 🔒 · `substack/2026-11-29-22-ideas-para-los-proximos-10-anos.md` · https://cerebro.10am.pro/go/22-ideas-para-los-proximos-10-anos · temas: IA, portafolio, colombia, energia, SOL
