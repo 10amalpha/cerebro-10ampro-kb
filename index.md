@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 181 posts de Substack (56 exclusivos para suscriptores), 299 episodios de YouTube, 2214 posts de X en 13 archivos mensuales, 415 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 182 posts de Substack (57 exclusivos para suscriptores), 301 episodios de YouTube, 2224 posts de X en 13 archivos mensuales, 415 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -64,7 +64,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-07-25 · E104: ¿Qué es un validador en crypto y cómo vivir de ello?. Juan Andrés Calderón · `youtube/2024-07-25-lJHhwA7eKkQ.md` · https://www.youtube.com/watch?v=lJHhwA7eKkQ
 - 2024-08-22 · E108: ¡Bitcoin, la vacuna contra el corralito! Equipo 10AMPRO · `youtube/2024-08-22-zCmyQyVPdqk.md` · https://www.youtube.com/watch?v=zCmyQyVPdqk
 
-### TSLA (225)
+### TSLA (227)
+- 2026-12-16 · Tesla Será el Empleador Más Grande del Mundo 🔒 · `substack/2026-12-16-tesla-sera-el-empleador-mas-grande.md` · https://cerebro.10am.pro/go/tesla-sera-el-empleador-mas-grande
 - 2024-05-31 · E96: Tesla, pura energía. Antonio Linares · `youtube/2024-05-31-4ueITmEGCto.md` · https://www.youtube.com/watch?v=4ueITmEGCto
 - 2025-07-06 · Tesla Será la Compañía mas Valiosa del Mundo · `substack/2025-07-06-tesla-sera-la-compania-mas-valiosa.md` · https://cerebro.10am.pro/go/tesla-sera-la-compania-mas-valiosa
 - 2026-08-04 · Tesla: El Capex que Wall Street No Sabe Leer 🔒 · `substack/2026-08-04-tesla-el-capex-que-wall-street-no.md` · https://cerebro.10am.pro/go/tesla-el-capex-que-wall-street-no
@@ -72,6 +73,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-10-10 · E116: Del colegio hacia Tesla. Martín Peláez. CTO Plenti · `youtube/2024-10-10-oYRaIsFZTMg.md` · https://www.youtube.com/watch?v=oYRaIsFZTMg
 - 2026-01-22 · E190: Forecast 2026. Hernán Jaramillo, Darío Palacio, Andrés Arias, Guillermo Valencia, El Gordo. · `youtube/2026-01-22-yIPNyvVyApk.md` · https://www.youtube.com/watch?v=yIPNyvVyApk
 - 2026-11-30 · Tesla: la tesis maestra (no es una empresa de carros) · `youtube/2026-11-30-WHtv0TXVdNU.md` · https://www.youtube.com/watch?v=WHtv0TXVdNU
+- 2026-12-16 · Parte 2. Tesla Será el Empleador Más Grande del Mundo · `youtube/2026-12-16-ov3MMXWenLw.md` · https://www.youtube.com/watch?v=ov3MMXWenLw
 - 2022-12-09 · E17: Probamos la actualización de Tesla FSD Beta. Utilizamos y aplicamos la IA de ChatGPT ;D · `youtube/2022-12-09-znZJ_aepTrA.md` · https://www.youtube.com/watch?v=znZJ_aepTrA
 - 2024-02-23 · Chat 10ampro (cerebro) — 2024-02-23 · `chat/chat-cerebro-2024-02-23.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2024-09-19 · E113: Los Pros y contras de Elon Musk. Ernesto Montesano · `youtube/2024-09-19-jqT7uUfrOK4.md` · https://www.youtube.com/watch?v=jqT7uUfrOK4
@@ -88,8 +90,6 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-01-05 · E75: Predicciones 2024 del equipo 10AMPRO · `youtube/2024-01-05-35lqHI3c7VM.md` · https://www.youtube.com/watch?v=35lqHI3c7VM
 - 2026-06-04 · E211: ¿Dónde puedo cargar la batería de mi Tesla? · `youtube/2026-06-04-PgZE20FHhdo.md` · https://www.youtube.com/watch?v=PgZE20FHhdo
 - 2026-02-10 · La Inteligencia Artificial Va a Escapar de la Tierra 🔒 · `substack/2026-02-10-la-inteligencia-artificial-va-a-escapar.md` · https://cerebro.10am.pro/go/la-inteligencia-artificial-va-a-escapar
-- 2022-11-04 · E12: Comprar Twitter, la visión de Elon Musk.¿Tony Stark o Lex Luthor?. Drones y sus posibilidades. · `youtube/2022-11-04-v0OmKCs8I8k.md` · https://www.youtube.com/watch?v=v0OmKCs8I8k
-- 2026-08 · Posts de X @holdmybirra — 2026-08 · `x/2026-08.md` · https://x.com/holdmybirra
 
 ### HOOD (84)
 - 2026-09-10 · $SOL gana el corto, $HOOD gana en la distribución - Santiago Santos. Nos vemos en el Día D. #224 · `youtube/2026-09-10--4g59XpuuZY.md` · https://www.youtube.com/watch?v=-4g59XpuuZY
@@ -320,7 +320,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-02-05 · E192: Duolingo no es una app: es la IA que está redefiniendo cómo aprendemos. Antonio Linares · `youtube/2026-02-05-7dMgmo76Dqw.md` · https://www.youtube.com/watch?v=7dMgmo76Dqw
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra
 
-### SpaceX (82)
+### SpaceX (84)
 - 2026-11-02 · SpaceX Q3 2026: La Matemática que Nadie Está Haciendo 🔒 · `substack/2026-11-02-spacex-q3-2026-la-matematica-que.md` · https://cerebro.10am.pro/go/spacex-q3-2026-la-matematica-que
 - 2025-11-08 · SpaceX: La Compañía más Importante de la Tierra · `substack/2025-11-08-spacex-el-elevador-que-redefine-el.md` · https://cerebro.10am.pro/go/spacex-el-elevador-que-redefine-el
 - 2026-08-11 · SpaceX Encontró un Negocio Más Grande que los Cohetes 🔒 · `substack/2026-08-11-spacex-el-negocio-de-computo-crece.md` · https://cerebro.10am.pro/go/spacex-el-negocio-de-computo-crece
@@ -330,6 +330,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-11-10 · El Techo de la Tierra Son 500 GW  🔒 · `substack/2026-11-10-el-techo-de-la-tierra-son-500-gw.md` · https://cerebro.10am.pro/go/el-techo-de-la-tierra-son-500-gw
 - 2026-09-02 · GDP 05: SpaceX Encontró un Negocio Más Grande que los Cohetes · `youtube/2026-09-02-m-aChUvY_bI.md` · https://www.youtube.com/watch?v=m-aChUvY_bI
 - 2026-09-02 · GDP 05: SpaceX Encontró un Negocio Más Grande que los Cohetes 📱 · `youtube/2026-09-02-nmHdcD_xXjg.md` · https://www.youtube.com/watch?v=nmHdcD_xXjg
+- 2026-12-16 · Tesla Será el Empleador Más Grande del Mundo 🔒 · `substack/2026-12-16-tesla-sera-el-empleador-mas-grande.md` · https://cerebro.10am.pro/go/tesla-sera-el-empleador-mas-grande
 - 2026-06-18 · E213: SpaceX. El mayor IPO de la última década y lo que significa para los portafolios de inversión. · `youtube/2026-06-18-Bclu6jOdid4.md` · https://www.youtube.com/watch?v=Bclu6jOdid4
 - 2025-01-16 · E132: Es más barato lanzar cohetes 🚀 desde Antioquia-Colombia 🇨🇴  , que desde Texas. Diego Jiménez · `youtube/2025-01-16-sjKZP7K1DEs.md` · https://www.youtube.com/watch?v=sjKZP7K1DEs
 - 2026-05-23 · E210: ¿Qué es pensar en grande? Un puerto espacial en el Golfo de Urabá. Gobernador de Antioquía. · `youtube/2026-05-23-4Q_0z20L0Gw.md` · https://www.youtube.com/watch?v=4Q_0z20L0Gw
@@ -344,8 +345,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-10-24 · Tesla Q3 2026: El 75% que Wall Street No Puso en el Modelo 🔒 · `substack/2026-10-24-tesla-q3-2026-el-75-que-wall-street.md` · https://cerebro.10am.pro/go/tesla-q3-2026-el-75-que-wall-street
 - 2026-01-22 · E190: Forecast 2026. Hernán Jaramillo, Darío Palacio, Andrés Arias, Guillermo Valencia, El Gordo. · `youtube/2026-01-22-yIPNyvVyApk.md` · https://www.youtube.com/watch?v=yIPNyvVyApk
 - 2026-07-13 · ⚡ Episodio Especial 04: Evento en vivo - Episodio 200. Ongoing Medellín. · `youtube/2026-07-13-xYI3jNhSPC0.md` · https://www.youtube.com/watch?v=xYI3jNhSPC0
-- 2026-08-04 · Tesla: El Capex que Wall Street No Sabe Leer 🔒 · `substack/2026-08-04-tesla-el-capex-que-wall-street-no.md` · https://cerebro.10am.pro/go/tesla-el-capex-que-wall-street-no
-- 2023-11-24 · E69: Medellín 10X. Cómo multiplicar por 10 el PIB de la ciudad de Medellín - Colombia 🇨🇴 en 5 años. · `youtube/2023-11-24-53WSW_h3eew.md` · https://www.youtube.com/watch?v=53WSW_h3eew
+- 2026-12-16 · Parte 2. Tesla Será el Empleador Más Grande del Mundo · `youtube/2026-12-16-ov3MMXWenLw.md` · https://www.youtube.com/watch?v=ov3MMXWenLw
 
 ### DLMM (42)
 - 2024-04-05 · E88: Contenido ALPHA para tener un rendimiento del 1 a 3% diario en Meteora · `youtube/2024-04-05-0bFtwX1HAHQ.md` · https://www.youtube.com/watch?v=0bFtwX1HAHQ
@@ -374,7 +374,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-02-22 · Chat 10ampro (cerebro) — 2024-02-22 · `chat/chat-cerebro-2024-02-22.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2024-02-24 · Chat 10ampro (cerebro) — 2024-02-24 · `chat/chat-cerebro-2024-02-24.md` · (chat privado, sin URL: cita Substack/YouTube)
 
-### macro (242)
+### macro (243)
 - 2025-09-28 · El Arquitecto Silencioso del Dólar · `substack/2025-09-28-el-arquitecto-silencioso-del-dolar.md` · https://cerebro.10am.pro/go/el-arquitecto-silencioso-del-dolar
 - 2025-12-27 · El Hombre que Está Reprogramando la Economía de Estados Unidos · `substack/2025-12-27-el-hombre-que-esta-reprogramando.md` · https://cerebro.10am.pro/go/el-hombre-que-esta-reprogramando
 - 2025-04-06 · La tesis del 10x de 10ampro · `substack/2025-04-06-la-tesis-del-10x-de-10ampro.md` · https://cerebro.10am.pro/go/la-tesis-del-10x-de-10ampro
@@ -423,7 +423,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-08-26 · GDP 04: Bessent activa el Bullrun · `youtube/2026-08-26-yy3eEXTUy50.md` · https://www.youtube.com/watch?v=yy3eEXTUy50
 - 2026-01 · Posts de X @holdmybirra — 2026-01 · `x/2026-01.md` · https://x.com/holdmybirra
 
-### geopolitica (223)
+### geopolitica (225)
 - 2025-04-08 · 10AM Pro Live:  Las tarifas de Estados Unidos y su impacto. Equipo 10AMPRO · `youtube/2025-04-08-I0rx4-NZdnQ.md` · https://www.youtube.com/watch?v=I0rx4-NZdnQ
 - 2026-03-19 · E200: Irán 🇮🇷 , petróleo🛢️, dólar 💵 y drones. Hernán, Darío, Guillermo, Andrés Felipe y El Gordo. · `youtube/2026-03-19-QbS-TGwMuw0.md` · https://www.youtube.com/watch?v=QbS-TGwMuw0
 - 2026-04-16 · E204: 🇮🇷 Irán, Donald Trump y El Estrecho de Ormuz. · `youtube/2026-04-16-HhBfwrQyvwA.md` · https://www.youtube.com/watch?v=HhBfwrQyvwA
@@ -558,7 +558,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-07-13 · ⚡ Episodio Especial 04: Evento en vivo - Episodio 200. Ongoing Medellín. · `youtube/2026-07-13-xYI3jNhSPC0.md` · https://www.youtube.com/watch?v=xYI3jNhSPC0
 - 2026-10-09 · La cuenta regresiva. Última previa al Día D: geopolítica, energía y elecciones en Estados Unidos. · `youtube/2026-10-09-Zc12h2zZM4Y.md` · https://www.youtube.com/watch?v=Zc12h2zZM4Y
 
-### colombia (312)
+### colombia (314)
 - 2026-03-09 · Live: Elecciones congreso de Colombia 2026. · `youtube/2026-03-09-Gi91aAEauHU.md` · https://www.youtube.com/watch?v=Gi91aAEauHU
 - 2026-08-13 · Live: Menos pitch, más dinero. Ana María Osorio & Ricardo Peláez. Conexión Summit. · `youtube/2026-08-13-H0w-WgHHKjg.md` · https://www.youtube.com/watch?v=H0w-WgHHKjg
 - 2025-08-28 · E168: La urgencia de la Colombia ganadora. Sebastián Salazar. Estrategia Emergente · `youtube/2025-08-28-FykuBZB69KU.md` · https://www.youtube.com/watch?v=FykuBZB69KU
@@ -593,7 +593,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-10-12 · La Regla del 5% · `substack/2026-10-12-nunca-vendo-la-mas-grande.md` · https://cerebro.10am.pro/go/nunca-vendo-la-mas-grande
 - 2026-12-08 · Es Imposible Falsificar Energía 🔒 · `substack/2026-12-08-es-imposible-falsificar-energia.md` · https://cerebro.10am.pro/go/es-imposible-falsificar-energia
 
-### tesis_10x (94)
+### tesis_10x (95)
 - 2026-06-24 · ¿Cuál de Mis 6 Convicciones Hará 10x Primero? 🔒 · `substack/2026-06-24-cual-de-mis-6-convicciones-hara-10x.md` · https://cerebro.10am.pro/go/cual-de-mis-6-convicciones-hara-10x
 - 2025-04-06 · La tesis del 10x de 10ampro · `substack/2025-04-06-la-tesis-del-10x-de-10ampro.md` · https://cerebro.10am.pro/go/la-tesis-del-10x-de-10ampro
 - 2026-12-09 · El 10x mindset: la tesis maestra (multiplicar por 10 no empieza por el activo) · `youtube/2026-12-09-ldreFxy6j7M.md` · https://www.youtube.com/watch?v=ldreFxy6j7M
@@ -665,7 +665,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-04-09 · Chat 10ampro (cerebro) — 2024-04-09 · `chat/chat-cerebro-2024-04-09.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra
 
-### energia (220)
+### energia (221)
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2026-11-05 · La era de los ⚡️ Gigavatios: Por qué los megas ya no alcanzan. E230 · `youtube/2026-11-05-SyDYxjhPH2M.md` · https://www.youtube.com/watch?v=SyDYxjhPH2M
 - 2025-06-19 · E158: Los países ricos ya eligieron: ⚛️ Energía Nuclear . Lisandro Pérez 🇦🇷 · `youtube/2025-06-19-wXSM3Qb3eC4.md` · https://www.youtube.com/watch?v=wXSM3Qb3eC4
@@ -721,6 +721,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## Substack (todos)
 
+- 2026-12-16 · Tesla Será el Empleador Más Grande del Mundo 🔒 · `substack/2026-12-16-tesla-sera-el-empleador-mas-grande.md` · https://cerebro.10am.pro/go/tesla-sera-el-empleador-mas-grande · temas: TSLA, SpaceX, colombia, geopolitica, tesis_10x, energia
 - 2026-12-11 · WTF ¿Bitcoin en crisis o en rebaja? Qué está pasando y qué viene en la era de la abundancia - E235 · `substack/2026-12-11-wtf-bitcoin-en-crisis-o-en-rebaja.md` · https://cerebro.10am.pro/go/wtf-bitcoin-en-crisis-o-en-rebaja
 - 2026-12-08 · Es Imposible Falsificar Energía 🔒 · `substack/2026-12-08-es-imposible-falsificar-energia.md` · https://cerebro.10am.pro/go/es-imposible-falsificar-energia · temas: BTC, IA, macro, energia, hurdle_rate, SOL
 - 2026-12-07 · Las tesis de 10am explicadas en videos de 10 minutos cada una 🔒 · `substack/2026-12-07-las-tesis-de-10am-explicadas-en-videos.md` · https://cerebro.10am.pro/go/las-tesis-de-10am-explicadas-en-videos
@@ -905,6 +906,8 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## YouTube (todos)
 
+- 2026-12-16 · Parte 2. Tesla Será el Empleador Más Grande del Mundo · `youtube/2026-12-16-ov3MMXWenLw.md` · https://www.youtube.com/watch?v=ov3MMXWenLw · temas: TSLA, SpaceX
+- 2026-12-14 · ⚡️ Episodio Especial: Servidumbre voluntaria: Por qué los colombianos aman al Estado. · `youtube/2026-12-14-ggg1V-J4vuA.md` · https://www.youtube.com/watch?v=ggg1V-J4vuA · temas: colombia, macro, geopolitica
 - 2026-12-12 · Bitcoin la tesis original explicada en 10 minutos · `youtube/2026-12-12-u3eHw5T3hbI.md` · https://www.youtube.com/watch?v=u3eHw5T3hbI · temas: BTC, macro, IA, energia
 - 2026-12-11 · WTF ¿Bitcoin en crisis o en rebaja? Qué está pasando y qué viene en la era de la abundancia - E235 · `youtube/2026-12-11-pFM6HcIFUBU.md` · https://www.youtube.com/watch?v=pFM6HcIFUBU · temas: BTC, IA, energia, macro, TSLA, colombia
 - 2026-12-10 · Los portafolios de los muertos producen mejores retornos que el de los vivos - eso es high time pref · `youtube/2026-12-10-Na7p4Vn2WS0.md` · https://www.youtube.com/watch?v=Na7p4Vn2WS0 · temas: tesis_10x, BTC
@@ -1207,7 +1210,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## X (archivos mensuales)
 
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: colombia, BTC, SOL, TSLA, energia, PLTR
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: colombia, BTC, TSLA, SOL, energia, IA
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra · temas: IA, colombia, PLTR, macro, SOL, TSLA
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra · temas: colombia, energia, geopolitica, macro, IA, PLTR
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra · temas: colombia, macro, IA, energia, HOOD, PLTR
