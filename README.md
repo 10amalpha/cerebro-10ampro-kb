@@ -12,7 +12,7 @@ Se actualiza solo todos los días.
 |---|---|
 | `substack/` | 182 posts de [10am.pro](https://www.10am.pro), texto completo (57 son exclusivos para suscriptores y llevan `paywalled: true`) |
 | `youtube/` | 301 episodios y lives del canal [@10ampro](https://www.youtube.com/@10ampro) con transcripción |
-| `x/` | 2224 posts de [@holdmybirra](https://x.com/holdmybirra), un archivo por mes (desde dic. 2025) |
+| `x/` | 2237 posts de [@holdmybirra](https://x.com/holdmybirra), un archivo por mes (desde dic. 2025) |
 | `chat/` | 415 notas diarias del chat de WhatsApp de 10ampro, anonimizadas: solo mensajes de Hernán y miembros autorizados, sin nombres ni teléfonos de otros miembros |
 | `index.md` | Índice por tema y ticker (BTC, SOL, TSLA, HOOD, PLTR, HIMS, DLMM, macro…) con rutas y URLs |
 | `topics.json` | Mapa compacto tema/ticker → archivos, para búsqueda rápida |
@@ -37,4 +37,4 @@ Para encontrar contenido: busca el tema/ticker en `topics.json` o `index.md` y a
 ## Aviso
 
 Contenido © 10ampro / Hernán Jaramillo. Nada aquí es asesoría financiera.
-Última actualización: 2026-12-16.
+Última actualización: 2026-12-17.
