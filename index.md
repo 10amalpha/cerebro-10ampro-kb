@@ -4,13 +4,13 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 184 posts de Substack (58 exclusivos para suscriptores), 303 episodios de YouTube, 2255 posts de X en 13 archivos mensuales, 415 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 184 posts de Substack (58 exclusivos para suscriptores), 304 episodios de YouTube, 2260 posts de X en 13 archivos mensuales, 415 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
 ## Por tema / ticker
 
-### BTC (296)
+### BTC (297)
 - 2025-04-10 · E148: Solana Vs Bitcoin. Equipo 10AMPRO · `youtube/2025-04-10-HwRhmWnO7ss.md` · https://www.youtube.com/watch?v=HwRhmWnO7ss
 - 2024-08-22 · E108: ¡Bitcoin, la vacuna contra el corralito! Equipo 10AMPRO · `youtube/2024-08-22-zCmyQyVPdqk.md` · https://www.youtube.com/watch?v=zCmyQyVPdqk
 - 2025-06-05 · E156: El último Bitcoin. Equipo 10AMPRO · `youtube/2025-06-05-7YN24s8Ipg0.md` · https://www.youtube.com/watch?v=7YN24s8Ipg0
@@ -374,10 +374,11 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-02-22 · Chat 10ampro (cerebro) — 2024-02-22 · `chat/chat-cerebro-2024-02-22.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2024-02-24 · Chat 10ampro (cerebro) — 2024-02-24 · `chat/chat-cerebro-2024-02-24.md` · (chat privado, sin URL: cita Substack/YouTube)
 
-### macro (245)
+### macro (246)
 - 2025-09-28 · El Arquitecto Silencioso del Dólar · `substack/2025-09-28-el-arquitecto-silencioso-del-dolar.md` · https://cerebro.10am.pro/go/el-arquitecto-silencioso-del-dolar
 - 2026-12-20 · Bessent vs la Fed: La Guerra por $14.7T de Dólares 🔒 · `substack/2026-12-20-bessent-vs-la-fed-la-guerra-por-147t.md` · https://cerebro.10am.pro/go/bessent-vs-la-fed-la-guerra-por-147t
 - 2025-12-27 · El Hombre que Está Reprogramando la Economía de Estados Unidos · `substack/2025-12-27-el-hombre-que-esta-reprogramando.md` · https://cerebro.10am.pro/go/el-hombre-que-esta-reprogramando
+- 2026-12-20 · Parte 2: The City of London tenía secuestrado el dólar · `youtube/2026-12-20-O__zrFH6KHM.md` · https://www.youtube.com/watch?v=O__zrFH6KHM
 - 2025-04-06 · La tesis del 10x de 10ampro · `substack/2025-04-06-la-tesis-del-10x-de-10ampro.md` · https://cerebro.10am.pro/go/la-tesis-del-10x-de-10ampro
 - 2025-04-17 · E149: Una mirada macro del mundo. Guillermo Valencia · `youtube/2025-04-17-m4N7_3nDCcQ.md` · https://www.youtube.com/watch?v=m4N7_3nDCcQ
 - 2025-04-08 · 10AM Pro Live:  Las tarifas de Estados Unidos y su impacto. Equipo 10AMPRO · `youtube/2025-04-08-I0rx4-NZdnQ.md` · https://www.youtube.com/watch?v=I0rx4-NZdnQ
@@ -399,14 +400,14 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2023-09-29 · E60: Estructurar un portafolio de inversión en inmuebles en EEUU y desde cualquier parte del mundo. · `youtube/2023-09-29-u2axXYHz-Gs.md` · https://www.youtube.com/watch?v=u2axXYHz-Gs
 - 2026-10-09 · La cuenta regresiva. Última previa al Día D: geopolítica, energía y elecciones en Estados Unidos. · `youtube/2026-10-09-Zc12h2zZM4Y.md` · https://www.youtube.com/watch?v=Zc12h2zZM4Y
 - 2026-04-21 · E205: Michael Saylor ¿Se quiebra con STRC? · `youtube/2026-04-21-5_O7F3V1lsk.md` · https://www.youtube.com/watch?v=5_O7F3V1lsk
-- 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 
-### Bessent (21)
+### Bessent (22)
 - 2025-09-28 · El Arquitecto Silencioso del Dólar · `substack/2025-09-28-el-arquitecto-silencioso-del-dolar.md` · https://cerebro.10am.pro/go/el-arquitecto-silencioso-del-dolar
 - 2025-12-27 · El Hombre que Está Reprogramando la Economía de Estados Unidos · `substack/2025-12-27-el-hombre-que-esta-reprogramando.md` · https://cerebro.10am.pro/go/el-hombre-que-esta-reprogramando
 - 2026-12-20 · Bessent vs la Fed: La Guerra por $14.7T de Dólares 🔒 · `substack/2026-12-20-bessent-vs-la-fed-la-guerra-por-147t.md` · https://cerebro.10am.pro/go/bessent-vs-la-fed-la-guerra-por-147t
 - 2025-06-01 · 1 TERAWATT: LA CARRERA ENERGÉTICA DE EE.UU. · `substack/2025-06-01-1-terawatt-la-carrera-energetica.md` · https://cerebro.10am.pro/go/1-terawatt-la-carrera-energetica
 - 2026-08-23 · Cuando el Perro Grande Bosteza · `substack/2026-08-23-hormuz-no-era-iran.md` · https://cerebro.10am.pro/go/hormuz-no-era-iran
+- 2026-12-20 · Parte 2: The City of London tenía secuestrado el dólar · `youtube/2026-12-20-O__zrFH6KHM.md` · https://www.youtube.com/watch?v=O__zrFH6KHM
 - 2026-03-15 · El Modelo de Negocio del Caos: 500 Años de Historia en Una Milla Cuadrada 🔒 · `substack/2026-03-15-the-end-game-quien-se-beneficia-del.md` · https://cerebro.10am.pro/go/the-end-game-quien-se-beneficia-del
 - 2026-08-20 · Chat 10ampro (cerebro) — 2026-08-20 · `chat/chat-cerebro-2026-08-20.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2026-01-25 · 🔨 The Hammer: Howard Lutnick y la Reconfiguración del Comercio Global · `substack/2026-01-25-the-hammer-howard-lutnick-y-la-reconfiguracion.md` · https://cerebro.10am.pro/go/the-hammer-howard-lutnick-y-la-reconfiguracion
@@ -424,7 +425,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-08-26 · GDP 04: Bessent activa el Bullrun · `youtube/2026-08-26-yy3eEXTUy50.md` · https://www.youtube.com/watch?v=yy3eEXTUy50
 - 2026-01 · Posts de X @holdmybirra — 2026-01 · `x/2026-01.md` · https://x.com/holdmybirra
 
-### geopolitica (226)
+### geopolitica (228)
 - 2025-04-08 · 10AM Pro Live:  Las tarifas de Estados Unidos y su impacto. Equipo 10AMPRO · `youtube/2025-04-08-I0rx4-NZdnQ.md` · https://www.youtube.com/watch?v=I0rx4-NZdnQ
 - 2026-03-19 · E200: Irán 🇮🇷 , petróleo🛢️, dólar 💵 y drones. Hernán, Darío, Guillermo, Andrés Felipe y El Gordo. · `youtube/2026-03-19-QbS-TGwMuw0.md` · https://www.youtube.com/watch?v=QbS-TGwMuw0
 - 2026-04-16 · E204: 🇮🇷 Irán, Donald Trump y El Estrecho de Ormuz. · `youtube/2026-04-16-HhBfwrQyvwA.md` · https://www.youtube.com/watch?v=HhBfwrQyvwA
@@ -666,7 +667,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-04-09 · Chat 10ampro (cerebro) — 2024-04-09 · `chat/chat-cerebro-2024-04-09.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra
 
-### energia (223)
+### energia (224)
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2026-11-05 · La era de los ⚡️ Gigavatios: Por qué los megas ya no alcanzan. E230 · `youtube/2026-11-05-SyDYxjhPH2M.md` · https://www.youtube.com/watch?v=SyDYxjhPH2M
 - 2025-06-19 · E158: Los países ricos ya eligieron: ⚛️ Energía Nuclear . Lisandro Pérez 🇦🇷 · `youtube/2025-06-19-wXSM3Qb3eC4.md` · https://www.youtube.com/watch?v=wXSM3Qb3eC4
@@ -909,6 +910,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## YouTube (todos)
 
+- 2026-12-20 · Parte 2: The City of London tenía secuestrado el dólar · `youtube/2026-12-20-O__zrFH6KHM.md` · https://www.youtube.com/watch?v=O__zrFH6KHM · temas: macro, Bessent, geopolitica, BTC, energia
 - 2026-12-18 · Grokmaxxing: Así trabajamos con un equipo de agentes de IA liderados por Grok 🤖 . E236 · `youtube/2026-12-18-bYe65XC-HjQ.md` · https://www.youtube.com/watch?v=bYe65XC-HjQ · temas: IA, colombia, TSLA
 - 2026-12-18 · ⚡️ Episodio Especial: Tigre 🐅 en campaña, gatito 🐈  en el recorte. · `youtube/2026-12-18-qxlsQb7Iwcc.md` · https://www.youtube.com/watch?v=qxlsQb7Iwcc · temas: colombia, macro, energia, IA, emprendimiento, TSLA
 - 2026-12-16 · Parte 2. Tesla Será el Empleador Más Grande del Mundo · `youtube/2026-12-16-ov3MMXWenLw.md` · https://www.youtube.com/watch?v=ov3MMXWenLw · temas: TSLA, SpaceX
