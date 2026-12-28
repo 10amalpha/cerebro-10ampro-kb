@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 186 posts de Substack (59 exclusivos para suscriptores), 307 episodios de YouTube, 2309 posts de X en 13 archivos mensuales, 422 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 186 posts de Substack (59 exclusivos para suscriptores), 307 episodios de YouTube, 2324 posts de X en 13 archivos mensuales, 422 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -84,10 +84,10 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2023-08-18 · E54: Dieta de información de 10AMPRO · `youtube/2023-08-18-zcwm370SI70.md` · https://www.youtube.com/watch?v=zcwm370SI70
 - 2026-08-18 · Tesla: El capex que Wall Street no sabe leer 📱 · `youtube/2026-08-18-LNw2CvQ4Jmk.md` · https://www.youtube.com/watch?v=LNw2CvQ4Jmk
 - 2026-08-18 · Tesla: El capex que Wall Street no sabe leer · `youtube/2026-08-18-hP_b4YLchkU.md` · https://www.youtube.com/watch?v=hP_b4YLchkU
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2026-11-11 · HIMS Q3 2026: "That's a Trade We Will Make Every Time"  🔒 · `substack/2026-11-11-hims-q3-2026-thats-a-trade-we-will.md` · https://cerebro.10am.pro/go/hims-q3-2026-thats-a-trade-we-will
 - 2024-11-28 · E125: La nueva guerra fría. Guillermo Valencia. Macrowise & Scale · `youtube/2024-11-28-EW6XALnksjI.md` · https://www.youtube.com/watch?v=EW6XALnksjI
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2024-01-05 · E75: Predicciones 2024 del equipo 10AMPRO · `youtube/2024-01-05-35lqHI3c7VM.md` · https://www.youtube.com/watch?v=35lqHI3c7VM
 - 2026-06-04 · E211: ¿Dónde puedo cargar la batería de mi Tesla? · `youtube/2026-06-04-PgZE20FHhdo.md` · https://www.youtube.com/watch?v=PgZE20FHhdo
 
@@ -106,6 +106,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-01-22 · E190: Forecast 2026. Hernán Jaramillo, Darío Palacio, Andrés Arias, Guillermo Valencia, El Gordo. · `youtube/2026-01-22-yIPNyvVyApk.md` · https://www.youtube.com/watch?v=yIPNyvVyApk
 - 2026-08 · Posts de X @holdmybirra — 2026-08 · `x/2026-08.md` · https://x.com/holdmybirra
 - 2026-10-14 · El Dia D en Vivo. 14 de octubre de 2026 · `youtube/2026-10-14-KF3J__PZSxk.md` · https://www.youtube.com/watch?v=KF3J__PZSxk
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2026-06-24 · ¿Cuál de Mis 6 Convicciones Hará 10x Primero? 🔒 · `substack/2026-06-24-cual-de-mis-6-convicciones-hara-10x.md` · https://cerebro.10am.pro/go/cual-de-mis-6-convicciones-hara-10x
 - 2026-08-30 · La Tesis Alquilada · `substack/2026-08-30-la-tesis-alquilada.md` · https://cerebro.10am.pro/go/la-tesis-alquilada
 - 2026-12-27 · La Compañía que Copiaron Amazon, Tesla y Hims 🔒 · `substack/2026-12-27-el-algoritmo-de-negocios-mas-importante.md` · https://cerebro.10am.pro/go/el-algoritmo-de-negocios-mas-importante
@@ -116,7 +117,6 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-05-22 · E154: ¿Va ganando o perdiendo el portafolio de 10AMPRO en 2025? Descúbrelo en este análisis. · `youtube/2025-05-22-RG83P3KXJ5A.md` · https://www.youtube.com/watch?v=RG83P3KXJ5A
 - 2026-05 · Posts de X @holdmybirra — 2026-05 · `x/2026-05.md` · https://x.com/holdmybirra
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra
-- 2024-03-10 · Chat 10ampro (cerebro) — 2024-03-10 · `chat/chat-cerebro-2024-03-10.md` · (chat privado, sin URL: cita Substack/YouTube)
 
 ### PLTR (183)
 - 2025-08-20 · Palantir: la Compañía mas Importante de Occidente · `substack/2025-08-20-palantir-la-compania-mas-importante.md` · https://cerebro.10am.pro/go/palantir-la-compania-mas-importante
@@ -401,7 +401,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-10-09 · La cuenta regresiva. Última previa al Día D: geopolítica, energía y elecciones en Estados Unidos. · `youtube/2026-10-09-Zc12h2zZM4Y.md` · https://www.youtube.com/watch?v=Zc12h2zZM4Y
 - 2026-04-21 · E205: Michael Saylor ¿Se quiebra con STRC? · `youtube/2026-04-21-5_O7F3V1lsk.md` · https://www.youtube.com/watch?v=5_O7F3V1lsk
 
-### Bessent (22)
+### Bessent (23)
 - 2025-09-28 · El Arquitecto Silencioso del Dólar · `substack/2025-09-28-el-arquitecto-silencioso-del-dolar.md` · https://cerebro.10am.pro/go/el-arquitecto-silencioso-del-dolar
 - 2025-12-27 · El Hombre que Está Reprogramando la Economía de Estados Unidos · `substack/2025-12-27-el-hombre-que-esta-reprogramando.md` · https://cerebro.10am.pro/go/el-hombre-que-esta-reprogramando
 - 2026-12-20 · Bessent vs la Fed: La Guerra por $14.7T de Dólares 🔒 · `substack/2026-12-20-bessent-vs-la-fed-la-guerra-por-147t.md` · https://cerebro.10am.pro/go/bessent-vs-la-fed-la-guerra-por-147t
@@ -424,6 +424,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-08-26 · GDP 04: Bessent activa el Bullrun 📱 · `youtube/2026-08-26-l5-4WH2tkCs.md` · https://www.youtube.com/watch?v=l5-4WH2tkCs
 - 2026-08-26 · GDP 04: Bessent activa el Bullrun · `youtube/2026-08-26-yy3eEXTUy50.md` · https://www.youtube.com/watch?v=yy3eEXTUy50
 - 2026-01 · Posts de X @holdmybirra — 2026-01 · `x/2026-01.md` · https://x.com/holdmybirra
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 
 ### geopolitica (231)
 - 2025-04-08 · 10AM Pro Live:  Las tarifas de Estados Unidos y su impacto. Equipo 10AMPRO · `youtube/2025-04-08-I0rx4-NZdnQ.md` · https://www.youtube.com/watch?v=I0rx4-NZdnQ
@@ -462,6 +463,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-10-10 · E116: Del colegio hacia Tesla. Martín Peláez. CTO Plenti · `youtube/2024-10-10-oYRaIsFZTMg.md` · https://www.youtube.com/watch?v=oYRaIsFZTMg
 - 2025-05-04 · Señales vs Ruido y La Trilogia que me Mantiene Pobre · `substack/2025-05-04-senales-vs-ruido-y-la-trilogia-que.md` · https://cerebro.10am.pro/go/senales-vs-ruido-y-la-trilogia-que
 - 2026-11-21 · ¿Qué está pasando con Solana? 🔒 · `substack/2026-11-21-que-esta-pasando-con-solana.md` · https://cerebro.10am.pro/go/que-esta-pasando-con-solana
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2025-09-28 · El Arquitecto Silencioso del Dólar · `substack/2025-09-28-el-arquitecto-silencioso-del-dolar.md` · https://cerebro.10am.pro/go/el-arquitecto-silencioso-del-dolar
 - 2024-06-19 · Chat 10ampro (cerebro) — 2024-06-19 · `chat/chat-cerebro-2024-06-19.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2025-06-15 · El Problema de Pensar Que Estás Pensando · `substack/2025-06-15-el-problema-de-pensar-que-estas-pensando.md` · https://cerebro.10am.pro/go/el-problema-de-pensar-que-estas-pensando
@@ -472,14 +474,13 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2024-05-16 · Chat 10ampro (cerebro) — 2024-05-16 · `chat/chat-cerebro-2024-05-16.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2024-10-15 · E117: Web 3 Mobile Phone only USD$99. Jambo Technology (Eng) · `youtube/2024-10-15-jzCszPj74jY.md` · https://www.youtube.com/watch?v=jzCszPj74jY
 - 2026-08-19 · Dia 2 - 10AMPRO en Conexión Summit Medellín 2026 · `youtube/2026-08-19-AMjfjxB4Hc0.md` · https://www.youtube.com/watch?v=AMjfjxB4Hc0
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2024-09-02 · Chat 10ampro (cerebro) — 2024-09-02 · `chat/chat-cerebro-2024-09-02.md` · (chat privado, sin URL: cita Substack/YouTube)
 - 2025-11-29 · Los Memecoins Fueron el Stress-test; Aquí van los Tokens de Solana donde Sí Estoy Acumulando · `substack/2025-11-29-los-memecoins-fueron-el-stress-test.md` · https://cerebro.10am.pro/go/los-memecoins-fueron-el-stress-test
 - 2026-09-09 ·  La Creación de un Primitive Nuevo. 🔒 · `substack/2026-09-09-la-creacion-de-un-primitive-nuevo.md` · https://cerebro.10am.pro/go/la-creacion-de-un-primitive-nuevo
 - 2024-06-13 · E98: ¿Cómo pensamos en inversiones en 10AMPRO? Mariana Botero · `youtube/2024-06-13-_emkuBiHlPk.md` · https://www.youtube.com/watch?v=_emkuBiHlPk
 - 2024-07-04 · E101: ¿Qué es Wenia?. La apuesta de Bancolombia en el mundo Crypto. Pablo Arboleda · `youtube/2024-07-04-5n6aNZKkbuU.md` · https://www.youtube.com/watch?v=5n6aNZKkbuU
 
-### tokenizacion (35)
+### tokenizacion (36)
 - 2026-11-21 · ¿Qué está pasando con Solana? 🔒 · `substack/2026-11-21-que-esta-pasando-con-solana.md` · https://cerebro.10am.pro/go/que-esta-pasando-con-solana
 - 2026-09-09 ·  La Creación de un Primitive Nuevo. 🔒 · `substack/2026-09-09-la-creacion-de-un-primitive-nuevo.md` · https://cerebro.10am.pro/go/la-creacion-de-un-primitive-nuevo
 - 2025-09-04 · E169: Quien sepa gobernar tokens y electrones, gobernará el futuro. Gabriel Merlo 🇪🇸 · `youtube/2025-09-04-JdZCcg7QtLA.md` · https://www.youtube.com/watch?v=JdZCcg7QtLA
@@ -515,9 +516,9 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-09-13 · Diez Mil Agentes Resuelven un Problema de 200 Años 🔒 · `substack/2026-09-13-la-humanidad-perdio-el-monopolio.md` · https://cerebro.10am.pro/go/la-humanidad-perdio-el-monopolio
 - 2026-10-14 · El Dia D en Vivo. 14 de octubre de 2026 · `youtube/2026-10-14-KF3J__PZSxk.md` · https://www.youtube.com/watch?v=KF3J__PZSxk
 - 2025-01-23 · E134: La era del Solopreneur. ¿Cómo cambiar una nómina de 5 personas en agentes de AI? Dario Palacio · `youtube/2025-01-23-3rzUODpb6Oo.md` · https://www.youtube.com/watch?v=3rzUODpb6Oo
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2024-11-21 · E124: Aplicando Inteligencia Artificial en 10AMPRO. Con Felipe Aguirre. · `youtube/2024-11-21-DwwDKZPPt9I.md` · https://www.youtube.com/watch?v=DwwDKZPPt9I
 - 2026-11-19 · El problema de las empresas no es tecnológico, es cultural. Adrian Mastronardi. E232 · `youtube/2026-11-19-BHSfw6dmCCw.md` · https://www.youtube.com/watch?v=BHSfw6dmCCw
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2026-06-09 · El Primer Cliente Que No Respira (2nda parte) 🔒 · `substack/2026-06-09-el-primer-cliente-que-no-respira.md` · https://cerebro.10am.pro/go/el-primer-cliente-que-no-respira
 - 2025-07-17 · E162: Sin energía ⚡️ no hay presente… ¡y tampoco futuro!  🪫 · `youtube/2025-07-17-3XVtns7hu-8.md` · https://www.youtube.com/watch?v=3XVtns7hu-8
 - 2026-12-06 · Data y Electrones 🔒 · `substack/2026-12-06-data-y-electrones.md` · https://cerebro.10am.pro/go/data-y-electrones
@@ -1222,7 +1223,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## X (archivos mensuales)
 
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: colombia, IA, BTC, TSLA, energia, SOL
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: IA, colombia, BTC, TSLA, energia, SOL
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra · temas: IA, colombia, PLTR, macro, SOL, TSLA
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra · temas: colombia, energia, geopolitica, macro, IA, PLTR
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra · temas: colombia, macro, IA, energia, HOOD, PLTR
