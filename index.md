@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 186 posts de Substack (59 exclusivos para suscriptores), 307 episodios de YouTube, 2324 posts de X en 13 archivos mensuales, 429 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 186 posts de Substack (59 exclusivos para suscriptores), 307 episodios de YouTube, 2332 posts de X en 13 archivos mensuales, 429 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -314,11 +314,11 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-11-10 · El Techo de la Tierra Son 500 GW  🔒 · `substack/2026-11-10-el-techo-de-la-tierra-son-500-gw.md` · https://cerebro.10am.pro/go/el-techo-de-la-tierra-son-500-gw
 - 2026-11-14 · ⚡ Episodio Especial: El cisne negro de Jensen Huang. Nvidia · `youtube/2026-11-14-kP67mA_pwjU.md` · https://www.youtube.com/watch?v=kP67mA_pwjU
 - 2026-12-05 · Solana: ¿Crisis u oportunidad para tu portafolio? | E234 · `youtube/2026-12-05-cZ_7lhIqhiY.md` · https://www.youtube.com/watch?v=cZ_7lhIqhiY
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2025-06-01 · 1 TERAWATT: LA CARRERA ENERGÉTICA DE EE.UU. · `substack/2025-06-01-1-terawatt-la-carrera-energetica.md` · https://cerebro.10am.pro/go/1-terawatt-la-carrera-energetica
 - 2026-11-02 · SpaceX Q3 2026: La Matemática que Nadie Está Haciendo 🔒 · `substack/2026-11-02-spacex-q3-2026-la-matematica-que.md` · https://cerebro.10am.pro/go/spacex-q3-2026-la-matematica-que
 - 2024-11-28 · E125: La nueva guerra fría. Guillermo Valencia. Macrowise & Scale · `youtube/2024-11-28-EW6XALnksjI.md` · https://www.youtube.com/watch?v=EW6XALnksjI
 - 2026-02-05 · E192: Duolingo no es una app: es la IA que está redefiniendo cómo aprendemos. Antonio Linares · `youtube/2026-02-05-7dMgmo76Dqw.md` · https://www.youtube.com/watch?v=7dMgmo76Dqw
-- 2026-12-25 · Cierre 2026, proyección 2027 · Predecir 2027 es 100x más difícil por culpa de la singularidad · E237 · `youtube/2026-12-25-jlyFoUJlwQc.md` · https://www.youtube.com/watch?v=jlyFoUJlwQc
 
 ### SpaceX (85)
 - 2026-11-02 · SpaceX Q3 2026: La Matemática que Nadie Está Haciendo 🔒 · `substack/2026-11-02-spacex-q3-2026-la-matematica-que.md` · https://cerebro.10am.pro/go/spacex-q3-2026-la-matematica-que
@@ -513,10 +513,10 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 - 2024-05-03 · E92: ¿La IA será un nuevo Dios?. Gerardo Delgado. Nvidia · `youtube/2024-05-03-62xBbvvxMf4.md` · https://www.youtube.com/watch?v=62xBbvvxMf4
 - 2026-12-18 · Grokmaxxing: Así trabajamos con un equipo de agentes de IA liderados por Grok 🤖 . E236 · `youtube/2026-12-18-bYe65XC-HjQ.md` · https://www.youtube.com/watch?v=bYe65XC-HjQ
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2026-09-13 · Diez Mil Agentes Resuelven un Problema de 200 Años 🔒 · `substack/2026-09-13-la-humanidad-perdio-el-monopolio.md` · https://cerebro.10am.pro/go/la-humanidad-perdio-el-monopolio
 - 2026-10-14 · El Dia D en Vivo. 14 de octubre de 2026 · `youtube/2026-10-14-KF3J__PZSxk.md` · https://www.youtube.com/watch?v=KF3J__PZSxk
 - 2025-01-23 · E134: La era del Solopreneur. ¿Cómo cambiar una nómina de 5 personas en agentes de AI? Dario Palacio · `youtube/2025-01-23-3rzUODpb6Oo.md` · https://www.youtube.com/watch?v=3rzUODpb6Oo
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2024-11-21 · E124: Aplicando Inteligencia Artificial en 10AMPRO. Con Felipe Aguirre. · `youtube/2024-11-21-DwwDKZPPt9I.md` · https://www.youtube.com/watch?v=DwwDKZPPt9I
 - 2026-11-19 · El problema de las empresas no es tecnológico, es cultural. Adrian Mastronardi. E232 · `youtube/2026-11-19-BHSfw6dmCCw.md` · https://www.youtube.com/watch?v=BHSfw6dmCCw
 - 2026-06-09 · El Primer Cliente Que No Respira (2nda parte) 🔒 · `substack/2026-06-09-el-primer-cliente-que-no-respira.md` · https://cerebro.10am.pro/go/el-primer-cliente-que-no-respira
@@ -605,9 +605,9 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-12-06 · 3 Veces 10x: El Método Harada Aplicado para llegar a $US100 Millones · `substack/2025-12-06-3-veces-10x-el-metodo-harada-aplicado.md` · https://cerebro.10am.pro/go/3-veces-10x-el-metodo-harada-aplicado
 - 2026-10-12 · La Regla del 5% · `substack/2026-10-12-nunca-vendo-la-mas-grande.md` · https://cerebro.10am.pro/go/nunca-vendo-la-mas-grande
 - 2025-01-30 · E136: Las predicciones de 10AMPRO para el 2025. Equipo 10AMPRO · `youtube/2025-01-30-4RfzDtrKKnI.md` · https://www.youtube.com/watch?v=4RfzDtrKKnI
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2024-10-31 · E120: 🚙 Rivian, el próximo Tesla 🤯. Antonio Linares. · `youtube/2024-10-31-JVQ45TkT0sM.md` · https://www.youtube.com/watch?v=JVQ45TkT0sM
 - 2025-10-02 · E173: En el mundo de la energía, todo gira en torno al cobre. Nicolás Peláez. · `youtube/2025-10-02-snuwsCnIE1o.md` · https://www.youtube.com/watch?v=snuwsCnIE1o
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2026-08-02 · Robinhood: El Puente Ya Tiene 13 Carriles · `substack/2026-08-02-robinhood-el-puente-ya-tiene-13-carriles.md` · https://cerebro.10am.pro/go/robinhood-el-puente-ya-tiene-13-carriles
 - 2024-08-01 · E105: ¿Cómo pensar en 1000x? Javier Villamizar, Softbank. · `youtube/2024-08-01-VN1OIzdttrM.md` · https://www.youtube.com/watch?v=VN1OIzdttrM
 - 2026-01-22 · E190: Forecast 2026. Hernán Jaramillo, Darío Palacio, Andrés Arias, Guillermo Valencia, El Gordo. · `youtube/2026-01-22-yIPNyvVyApk.md` · https://www.youtube.com/watch?v=yIPNyvVyApk
@@ -1223,7 +1223,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## X (archivos mensuales)
 
-- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: IA, colombia, BTC, TSLA, energia, SOL
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra · temas: IA, colombia, TSLA, BTC, PLTR, energia
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra · temas: IA, colombia, PLTR, macro, SOL, TSLA
 - 2026-10 · Posts de X @holdmybirra — 2026-10 · `x/2026-10.md` · https://x.com/holdmybirra · temas: colombia, energia, geopolitica, macro, IA, PLTR
 - 2026-09 · Posts de X @holdmybirra — 2026-09 · `x/2026-09.md` · https://x.com/holdmybirra · temas: colombia, macro, IA, energia, HOOD, PLTR
