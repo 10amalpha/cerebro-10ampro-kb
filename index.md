@@ -4,7 +4,7 @@ Cómo usarlo: busca el tema o ticker abajo; cada línea es `fecha · título · 
 Los temas están ordenados por relevancia (más menciones primero; máx. 25 por tema — la lista completa está en `topics.json`).
 Al responder, cita siempre la URL original (Substack o YouTube) para llevar al lector al contenido.
 
-Totales: 186 posts de Substack (59 exclusivos para suscriptores), 307 episodios de YouTube, 2346 posts de X en 13 archivos mensuales, 429 notas diarias del chat de WhatsApp de 10ampro.
+Totales: 186 posts de Substack (59 exclusivos para suscriptores), 308 episodios de YouTube, 2355 posts de X en 13 archivos mensuales, 429 notas diarias del chat de WhatsApp de 10ampro.
 
 Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizados): úsalas para el criterio y las opiniones de Hernán, pero no tienen URL pública; enlaza siempre un post o episodio relacionado.
 
@@ -141,9 +141,9 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-02-27 · E141: AMD y el negocio de las inferencias. Antonio Linares. · `youtube/2025-02-27-ecIqTOs5sIQ.md` · https://www.youtube.com/watch?v=ecIqTOs5sIQ
 - 2026-09-24 · El Día D - La Previa · `youtube/2026-09-24-i4ST73gS5yA.md` · https://www.youtube.com/watch?v=i4ST73gS5yA
 - 2026-11-04 · ⚡️ El Día D. Andrés Felipe Arias: ¿Qué es la Ontología? · `youtube/2026-11-04-Ybja3TsU8MM.md` · https://www.youtube.com/watch?v=Ybja3TsU8MM
+- 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
 - 2023-03-17 · E31: Los secretos de un buen análisis de inversión. No te pierdas la entrevista con Antonio Linares. · `youtube/2023-03-17-g1J0I_-qSW8.md` · https://www.youtube.com/watch?v=g1J0I_-qSW8
 - 2024-12-12 · E127: ¿Se cumplieron las predicciones financieras en 10AMPRO?. Equipo 10AMPRO · `youtube/2024-12-12--nbXdwXnGnA.md` · https://www.youtube.com/watch?v=-nbXdwXnGnA
-- 2026-12-03 · ¿Vendiste IA en pánico? La IA se cayó en bolsa. Yo sigo pagando cada mes. ¿Dónde está la burbuja? · `youtube/2026-12-03-X-72pdsEGhg.md` · https://www.youtube.com/watch?v=X-72pdsEGhg
 
 ### HIMS (72)
 - 2026-05-06 · La Cárcel de los Péptidos  🔒 · `substack/2026-05-06-el-negocio-mas-grande-del-que-nadie.md` · https://cerebro.10am.pro/go/el-negocio-mas-grande-del-que-nadie
@@ -507,10 +507,10 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 - 2025-07-20 · Solana: El Destino Inevitable de los $700 Trillones en Mercados de Capital de Internet · `substack/2025-07-20-solana-el-destino-inevitable-de-los.md` · https://cerebro.10am.pro/go/solana-el-destino-inevitable-de-los
 - 2025-12-06 · 3 Veces 10x: El Método Harada Aplicado para llegar a $US100 Millones · `substack/2025-12-06-3-veces-10x-el-metodo-harada-aplicado.md` · https://cerebro.10am.pro/go/3-veces-10x-el-metodo-harada-aplicado
 
-### IA (280)
+### IA (281)
 - 2026-03-03 · El Sistema Operativo de los Agentes de IA Vale $225B — Y Casi Nadie Lo Está Mirando 🔒 · `substack/2026-03-03-si-yo-fuera-un-agente-el-portafolio.md` · https://cerebro.10am.pro/go/si-yo-fuera-un-agente-el-portafolio
-- 2026-07-29 · La élite de la inteligencia artificial: cinco trayectorias que están reescribiendo el siglo XXI 🔒 · `substack/2026-07-29-la-elite-de-la-inteligencia-artificial.md` · https://cerebro.10am.pro/go/la-elite-de-la-inteligencia-artificial
 - 2026-12 · Posts de X @holdmybirra — 2026-12 · `x/2026-12.md` · https://x.com/holdmybirra
+- 2026-07-29 · La élite de la inteligencia artificial: cinco trayectorias que están reescribiendo el siglo XXI 🔒 · `substack/2026-07-29-la-elite-de-la-inteligencia-artificial.md` · https://cerebro.10am.pro/go/la-elite-de-la-inteligencia-artificial
 - 2026-11 · Posts de X @holdmybirra — 2026-11 · `x/2026-11.md` · https://x.com/holdmybirra
 - 2024-05-03 · E92: ¿La IA será un nuevo Dios?. Gerardo Delgado. Nvidia · `youtube/2024-05-03-62xBbvvxMf4.md` · https://www.youtube.com/watch?v=62xBbvvxMf4
 - 2026-12-18 · Grokmaxxing: Así trabajamos con un equipo de agentes de IA liderados por Grok 🤖 . E236 · `youtube/2026-12-18-bYe65XC-HjQ.md` · https://www.youtube.com/watch?v=bYe65XC-HjQ
@@ -913,6 +913,7 @@ Las notas de `chat/` son conversaciones informales (Hernán y miembros autorizad
 
 ## YouTube (todos)
 
+- 2026-12-30 · La droga mas peligrosa que existe es un salario comodo · `youtube/2026-12-30-J6M2lIxsOTU.md` · https://www.youtube.com/watch?v=J6M2lIxsOTU · temas: IA
 - 2026-12-25 · Cierre 2026, proyección 2027 · Predecir 2027 es 100x más difícil por culpa de la singularidad · E237 · `youtube/2026-12-25-jlyFoUJlwQc.md` · https://www.youtube.com/watch?v=jlyFoUJlwQc · temas: PLTR, IA, SOL, SpaceX, BTC, macro
 - 2026-12-23 · ⚡️ Episodio Especial: Ley de Rescate: lo bueno, lo malo y lo feo. Con María Clara Posada · `youtube/2026-12-23-qvdWx_59l58.md` · https://www.youtube.com/watch?v=qvdWx_59l58 · temas: colombia, macro, geopolitica
 - 2026-12-21 · Metodo Harada para 3 veces 10x: $100K, $1M, $10M, $100M · `youtube/2026-12-21-hUuVn58vZ8Q.md` · https://www.youtube.com/watch?v=hUuVn58vZ8Q · temas: macro, tesis_10x, SOL, TSLA
